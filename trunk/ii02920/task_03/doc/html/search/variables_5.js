@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['steps_0',['steps',['../struct_experiment.html#a17482c2b05d46ac8ea76c972939144d6',1,'Experiment']]]
+  ['t_0',['t',['../struct_sample.html#a18168a190b425553aeb40fe9fe0aa16f',1,'Sample']]],
+  ['target_1',['target',['../struct_experiment.html#a3885812488c205405fcf0384594ae6eb',1,'Experiment']]]
 ];

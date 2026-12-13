@@ -19,10 +19,12 @@ struct PIDSettings {
 /// Регулятор хранит два предыдущих значения ошибки и фактически поданный сигнал.
 class PIDController {
     PIDSettings p;
-    double e1 = 0, e2 = 0, u = 0;
+    double e1 = 0;
+    double e2 = 0;
+    double u = 0;
 public:
     /// Проверяет конечность параметров, шаг и порядок границ.
-    explicit PIDController(PIDSettings settings) : p(settings) {
+    explicit PIDController(const PIDSettings& settings) : p(settings) {
         if (!std::isfinite(p.kp) || !std::isfinite(p.ki) || !std::isfinite(p.kd) ||
             !std::isfinite(p.dt) || p.dt <= 0 || !std::isfinite(p.uMin) ||
             !std::isfinite(p.uMax) || p.uMin >= p.uMax)
@@ -45,5 +47,9 @@ public:
     }
 
     /// Сбрасывает историю перед повторным запуском.
-    void reset() { e1 = e2 = u = 0; }
+    void reset() {
+        e1 = 0;
+        e2 = 0;
+        u = 0;
+    }
 };

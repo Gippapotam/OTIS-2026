@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
 <a href="class_model-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс Model<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
@@ -129,14 +129,12 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <tr class="memitem:a7a5b37ab2644c27fcdc58299da1e246f" id="r_a7a5b37ab2644c27fcdc58299da1e246f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a7a5b37ab2644c27fcdc58299da1e246f">reset</a> ()</td></tr>
 <tr class="memdesc:a7a5b37ab2644c27fcdc58299da1e246f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Восстанавливает начальную температуру перед новым опытом.  <br /></td></tr>
 <tr class="memitem:a29e4fd1a3f32b6df2814e2b9fb5dfacb" id="r_a29e4fd1a3f32b6df2814e2b9fb5dfacb"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a29e4fd1a3f32b6df2814e2b9fb5dfacb">value</a> () const</td></tr>
-<tr class="memdesc:a29e4fd1a3f32b6df2814e2b9fb5dfacb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает <a class="el" href="#ae9c25dfc4135e5a297fafb3ee9067991" title="Последнее рассчитанное значение.">y(k)</a> до следующего воздействия.  <br /></td></tr>
+<tr class="memdesc:a29e4fd1a3f32b6df2814e2b9fb5dfacb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает y(k) до следующего воздействия.  <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
-Защищенные данные</h2></td></tr>
-<tr class="memitem:a818053ffe5b906441c254c568b361ee0" id="r_a818053ffe5b906441c254c568b361ee0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a818053ffe5b906441c254c568b361ee0">initialY</a></td></tr>
-<tr class="memdesc:a818053ffe5b906441c254c568b361ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Исходная температура.  <br /></td></tr>
-<tr class="memitem:ae9c25dfc4135e5a297fafb3ee9067991" id="r_ae9c25dfc4135e5a297fafb3ee9067991"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ae9c25dfc4135e5a297fafb3ee9067991">y</a></td></tr>
-<tr class="memdesc:ae9c25dfc4135e5a297fafb3ee9067991"><td class="mdescLeft">&#160;</td><td class="mdescRight">Последнее рассчитанное значение.  <br /></td></tr>
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:abe7f04704ba8a0a57702007e62a7841b" id="r_abe7f04704ba8a0a57702007e62a7841b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abe7f04704ba8a0a57702007e62a7841b">setValue</a> (double nextY)</td></tr>
+<tr class="memdesc:abe7f04704ba8a0a57702007e62a7841b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет температуру, рассчитанную конкретной моделью.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Общий интерфейс объекта управления. Перед первым шагом температура равна y0. </p>
@@ -168,7 +166,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Создаёт объект с начальной температурой y0. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00015">15</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00019">19</a></p>
 
 </div>
 </div>
@@ -258,7 +256,36 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Переопределяется в <a class="el" href="class_model1__10.html#a376d1d9647730bf867c3350bdcaae8b7">Model1_10</a>.</p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00022">22</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00026">26</a></p>
+
+</div>
+</div>
+<a id="abe7f04704ba8a0a57702007e62a7841b" name="abe7f04704ba8a0a57702007e62a7841b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe7f04704ba8a0a57702007e62a7841b">&#9670;&#160;</a></span>setValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Model::setValue </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>nextY</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохраняет температуру, рассчитанную конкретной моделью. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00015">15</a></p>
 
 </div>
 </div>
@@ -285,62 +312,9 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </table>
 </div><div class="memdoc">
 
-<p>Возвращает <a class="el" href="#ae9c25dfc4135e5a297fafb3ee9067991" title="Последнее рассчитанное значение.">y(k)</a> до следующего воздействия. </p>
+<p>Возвращает y(k) до следующего воздействия. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00024">24</a></p>
-
-</div>
-</div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
-<a id="a818053ffe5b906441c254c568b361ee0" name="a818053ffe5b906441c254c568b361ee0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a818053ffe5b906441c254c568b361ee0">&#9670;&#160;</a></span>initialY</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Model::initialY</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Исходная температура. </p>
-
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00011">11</a></p>
-
-</div>
-</div>
-<a id="ae9c25dfc4135e5a297fafb3ee9067991" name="ae9c25dfc4135e5a297fafb3ee9067991"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9c25dfc4135e5a297fafb3ee9067991">&#9670;&#160;</a></span>y</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">double Model::y</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Последнее рассчитанное значение. </p>
-
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00012">12</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00028">28</a></p>
 
 </div>
 </div>

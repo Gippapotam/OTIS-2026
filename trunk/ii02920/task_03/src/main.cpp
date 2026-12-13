@@ -22,17 +22,44 @@ T ask(const std::string& prompt, T preset, T low, T high) {
         std::cout << prompt << " [" << preset << "]  ";
         std::string line;
         if (!std::getline(std::cin, line))
-            throw std::runtime_error("Ввод завершён до начала расчёта");
+            throw std::ios_base::failure("Ввод завершён до начала расчёта");
         if (line.empty()) return preset;
         std::replace(line.begin(), line.end(), ',', '.');
         std::istringstream input(line);
         T number;
-        char extra;
-        if ((input >> number) && !(input >> extra) && std::isfinite(number)
+        if (char extra{}; (input >> number) && !(input >> extra) && std::isfinite(number)
             && number >= low && number <= high)
             return number;
         std::cout << "Введите число от " << low << " до " << high << ".\n";
     }
+}
+
+/// Выбирает задание и условие остановки с учётом диапазона модели.
+static Experiment readExperiment(int type) {
+    Experiment exp;
+    if (type == 2) {
+        exp.target = 0.5;
+        exp.epsilon = 0.001;
+    }
+    if (type == 3) exp.steps = 80;
+    exp.target = ask("Заданная температура, °C", exp.target, -1e6, 1e6);
+    if (ask("Режим 1 — заданное число шагов, 2 — до точности", 1, 1, 2) == 1) {
+        exp.steps = ask("Число шагов", exp.steps, 1, 100000);
+    } else {
+        exp.mode = Mode::UntilTolerance;
+        exp.epsilon = ask("Допустимая ошибка, °C", exp.epsilon, 1e-12, 1e6);
+        exp.steps = 10000;
+    }
+    return exp;
+}
+
+/// Сохраняет таблицу и проверяет запись после закрытия файла.
+static void saveResults(const std::vector<Sample>& rows) {
+    std::ofstream file("result.csv");
+    if (!file) throw std::ios_base::failure("Не удалось открыть result.csv");
+    writeCSV(file, rows);
+    file.close();
+    if (!file) throw std::ios_base::failure("Ошибка записи result.csv");
 }
 
 /// Запрашивает модель, режим остановки и при необходимости коэффициенты.
@@ -45,29 +72,20 @@ int main() {
                   << "3. Модель 3.10 — метод Эйлера\n";
         int type = ask("Выберите модель", 1, 1, 3);
         PIDSettings p;
-        Experiment exp;
-        double a = 0.5, b = 0.4, b2 = 0.1, y0 = 0;
+        double a = 0.5;
+        double b = 0.4;
+        double b2 = 0.1;
+        double y0 = 0;
         if (type == 2) {
             p = {0.8, 1.0, 0.1, 1};
-            exp.target = 0.5;
-            exp.epsilon = 0.001;
             std::cout << "При стандартных a и b предел температуры по модулю равен 0,8 °C.\n";
         }
         if (type == 3) {
             a = 1;
             b = 0.5;
             p = {1.5, 1.5, 0.05, 0.1};
-            exp.steps = 80;
         }
-        exp.target = ask("Заданная температура, °C", exp.target, -1e6, 1e6);
-        int mode = ask("Режим 1 — заданное число шагов, 2 — до точности", 1, 1, 2);
-        if (mode == 1) {
-            exp.steps = ask("Число шагов", exp.steps, 1, 100000);
-        } else {
-            exp.mode = Mode::UntilTolerance;
-            exp.epsilon = ask("Допустимая ошибка, °C", exp.epsilon, 1e-12, 1e6);
-            exp.steps = 10000;
-        }
+        const Experiment exp = readExperiment(type);
         std::cout << "Kp = " << p.kp << "   Ki = " << p.ki << "   Kd = " << p.kd
                   << "   dt = " << p.dt << "   -100 ≤ u ≤ 100\n";
         if (ask("Настройки 1 — оставить, 2 — изменить", 1, 1, 2) == 2) {
@@ -95,12 +113,7 @@ int main() {
             if (ask("Продолжить расчёт? 1 — да, 2 — нет", 2, 1, 2) == 2) return 0;
         }
         auto rows = simulate(*model, p, exp);
-        std::ofstream file("result.csv");
-        if (!file) throw std::runtime_error("Не удалось открыть result.csv");
-        writeCSV(file, rows);
-        file.close();
-        if (!file) throw std::runtime_error("Ошибка записи result.csv");
-
+        saveResults(rows);
         std::cout << "\n";
         printTable(std::cout, rows);
         const Sample& last = rows.back();

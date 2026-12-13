@@ -1,10 +1,10 @@
 var indexSectionsWithContent =
 {
-  0: "adeikmnprstuvwyоту",
+  0: "adekmnprstuvwyоту",
   1: "emps",
   2: "mps",
   3: "amnprsuvw",
-  4: "deikmstuwy",
+  4: "dekmstuwy",
   5: "m",
   6: "оту"
 };

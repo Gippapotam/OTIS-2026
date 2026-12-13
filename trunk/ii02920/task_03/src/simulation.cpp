@@ -6,7 +6,7 @@
 #include <limits>
 #include <ostream>
 
-std::vector<Sample> simulate(Model& model, PIDSettings settings, Experiment experiment) {
+std::vector<Sample> simulate(Model& model, const PIDSettings& settings, Experiment experiment) {
     if (experiment.steps < 1 || experiment.steps > 100000 || !std::isfinite(experiment.target))
         throw std::invalid_argument("Проверьте задание и число шагов");
     if (experiment.mode == Mode::UntilTolerance &&
@@ -39,7 +39,7 @@ void writeCSV(std::ostream& out, const std::vector<Sample>& data) {
     out << "k,t,w,y,e,u\n" << std::setprecision(std::numeric_limits<double>::max_digits10);
     for (const Sample& row : data) {
         out << row.k << ',' << row.t << ',' << row.w << ',' << row.y << ',' << row.e << ',';
-        if (row.u) out << *row.u;
+        if (row.u.has_value()) out << *row.u;
         out << '\n';
     }
 }
@@ -55,7 +55,7 @@ void printTable(std::ostream& out, const std::vector<Sample>& data) {
         }
         out << std::setw(7) << row.k << std::setw(15) << row.t << std::setw(15) << row.w
             << std::setw(15) << row.y << std::setw(15) << row.e << std::setw(15);
-        if (row.u) out << *row.u;
+        if (row.u.has_value()) out << *row.u;
         else out << "-";
         out << '\n';
     }

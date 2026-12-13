@@ -30,7 +30,7 @@ struct Sample {
 };
 
 /// Моделирует замкнутый контур с начального состояния объекта.
-std::vector<Sample> simulate(Model& model, PIDSettings settings, Experiment experiment);
+std::vector<Sample> simulate(Model& model, const PIDSettings& settings, Experiment experiment);
 /// Сохраняет все отсчёты без округления до экранной точности.
 void writeCSV(std::ostream& out, const std::vector<Sample>& data);
 /// Выводит выровненную таблицу, сокращая длинные расчёты только на экране.

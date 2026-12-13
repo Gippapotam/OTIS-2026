@@ -129,20 +129,18 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <tr class="memitem:a7a5b37ab2644c27fcdc58299da1e246f pub_methods_class_model" id="r_a7a5b37ab2644c27fcdc58299da1e246f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a7a5b37ab2644c27fcdc58299da1e246f">reset</a> ()</td></tr>
 <tr class="memdesc:a7a5b37ab2644c27fcdc58299da1e246f pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Восстанавливает начальную температуру перед новым опытом.  <br /></td></tr>
 <tr class="memitem:a29e4fd1a3f32b6df2814e2b9fb5dfacb pub_methods_class_model" id="r_a29e4fd1a3f32b6df2814e2b9fb5dfacb"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a29e4fd1a3f32b6df2814e2b9fb5dfacb">value</a> () const</td></tr>
-<tr class="memdesc:a29e4fd1a3f32b6df2814e2b9fb5dfacb pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает <a class="el" href="class_model.html#ae9c25dfc4135e5a297fafb3ee9067991" title="Последнее рассчитанное значение.">y(k)</a> до следующего воздействия.  <br /></td></tr>
+<tr class="memdesc:a29e4fd1a3f32b6df2814e2b9fb5dfacb pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает y(k) до следующего воздействия.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Дополнительные унаследованные члены</h2></td></tr>
-<tr class="inherit_header pro_attribs_class_model"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_model.html">Model</a></td></tr>
-<tr class="memitem:a818053ffe5b906441c254c568b361ee0 pro_attribs_class_model" id="r_a818053ffe5b906441c254c568b361ee0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a818053ffe5b906441c254c568b361ee0">initialY</a></td></tr>
-<tr class="memdesc:a818053ffe5b906441c254c568b361ee0 pro_attribs_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Исходная температура.  <br /></td></tr>
-<tr class="memitem:ae9c25dfc4135e5a297fafb3ee9067991 pro_attribs_class_model" id="r_ae9c25dfc4135e5a297fafb3ee9067991"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#ae9c25dfc4135e5a297fafb3ee9067991">y</a></td></tr>
-<tr class="memdesc:ae9c25dfc4135e5a297fafb3ee9067991 pro_attribs_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Последнее рассчитанное значение.  <br /></td></tr>
+<tr class="inherit_header pro_methods_class_model"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_model.html">Model</a></td></tr>
+<tr class="memitem:abe7f04704ba8a0a57702007e62a7841b pro_methods_class_model" id="r_abe7f04704ba8a0a57702007e62a7841b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#abe7f04704ba8a0a57702007e62a7841b">setValue</a> (double nextY)</td></tr>
+<tr class="memdesc:abe7f04704ba8a0a57702007e62a7841b pro_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет температуру, рассчитанную конкретной моделью.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Модель 3.10. Уравнение с постоянным смещением решается методом Эйлера. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00069">69</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00078">78</a></p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
 <a id="a3530dfac332615d34874df9519eb92d0" name="a3530dfac332615d34874df9519eb92d0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3530dfac332615d34874df9519eb92d0">&#9670;&#160;</a></span>Model3_10()</h2>
@@ -183,7 +181,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Задаёт коэффициенты, положительный шаг интегрирования и начальную температуру. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00073">73</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00084">84</a></p>
 
 </div>
 </div>
@@ -215,7 +213,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Замещает <a class="el" href="class_model.html#a6172c55a4f22be390e48af04d279806d">Model</a>.</p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00079">79</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00090">90</a></p>
 
 </div>
 </div>
@@ -246,7 +244,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Замещает <a class="el" href="class_model.html#aae59507a433e4ad92a20cb1b46261485">Model</a>.</p>
 
-<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00084">84</a></p>
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00096">96</a></p>
 
 </div>
 </div>

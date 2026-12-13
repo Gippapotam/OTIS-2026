@@ -12,7 +12,7 @@ trap 'rm -rf "$temp"' EXIT
 (cd "$temp" && "$base/build/src/ii02920_task03")
 if [[ -f "$temp/result.csv" ]]; then
     mv "$temp/result.csv" result.csv
-    python3 plot.py result.csv graph.svg
+    python3 plot.py
     echo "График сохранён в $base/graph.svg"
     if [[ "${1:-}" != "--no-open" && "$(uname)" == Darwin ]]; then
         open -a Safari "$base/graph.svg"

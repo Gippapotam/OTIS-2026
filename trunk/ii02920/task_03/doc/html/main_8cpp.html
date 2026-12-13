@@ -121,6 +121,10 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <tr class="memitem:a19e8fc9beb12e7172c974b1601d2d544" id="r_a19e8fc9beb12e7172c974b1601d2d544"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
 <tr class="memitem:a19e8fc9beb12e7172c974b1601d2d544 template"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a19e8fc9beb12e7172c974b1601d2d544">ask</a> (const std::string &amp;prompt, T preset, T low, T high)</td></tr>
 <tr class="memdesc:a19e8fc9beb12e7172c974b1601d2d544"><td class="mdescLeft">&#160;</td><td class="mdescRight">Читает одно число. Пустая строка выбирает предложенное значение.  <br /></td></tr>
+<tr class="memitem:af668910fe5489dd5ccbcb98bb70efe63" id="r_af668910fe5489dd5ccbcb98bb70efe63"><td class="memItemLeft">static <a class="el" href="struct_experiment.html">Experiment</a>&#160;</td><td class="memItemRight"><a class="el" href="#af668910fe5489dd5ccbcb98bb70efe63">readExperiment</a> (int type)</td></tr>
+<tr class="memdesc:af668910fe5489dd5ccbcb98bb70efe63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выбирает задание и условие остановки с учётом диапазона модели.  <br /></td></tr>
+<tr class="memitem:a2a90ce96e3065f8b6346a2fba6ff41d9" id="r_a2a90ce96e3065f8b6346a2fba6ff41d9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2a90ce96e3065f8b6346a2fba6ff41d9">saveResults</a> (const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;rows)</td></tr>
+<tr class="memdesc:a2a90ce96e3065f8b6346a2fba6ff41d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет таблицу и проверяет запись после закрытия файла.  <br /></td></tr>
 <tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
 <tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрашивает модель, режим остановки и при необходимости коэффициенты.  <br /></td></tr>
 </table>
@@ -183,7 +187,65 @@ template&lt;class T&gt; </div>
 
 <p>Запрашивает модель, режим остановки и при необходимости коэффициенты. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00039">39</a></p>
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00066">66</a></p>
+
+</div>
+</div>
+<a id="af668910fe5489dd5ccbcb98bb70efe63" name="af668910fe5489dd5ccbcb98bb70efe63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af668910fe5489dd5ccbcb98bb70efe63">&#9670;&#160;</a></span>readExperiment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_experiment.html">Experiment</a> readExperiment </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выбирает задание и условие остановки с учётом диапазона модели. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00038">38</a></p>
+
+</div>
+</div>
+<a id="a2a90ce96e3065f8b6346a2fba6ff41d9" name="a2a90ce96e3065f8b6346a2fba6ff41d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a90ce96e3065f8b6346a2fba6ff41d9">&#9670;&#160;</a></span>saveResults()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void saveResults </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>rows</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохраняет таблицу и проверяет запись после закрытия файла. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00057">57</a></p>
 
 </div>
 </div>

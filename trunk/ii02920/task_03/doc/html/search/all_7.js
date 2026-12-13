@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['pidcontroller_0',['PIDController',['../class_p_i_d_controller.html',1,'PIDController'],['../class_p_i_d_controller.html#a4218e0e9355b3403b3ccf35d75e4034b',1,'PIDController::PIDController()']]],
-  ['pidcontroller_2eh_1',['PIDController.h',['../_p_i_d_controller_8h.html',1,'']]],
-  ['pidsettings_2',['PIDSettings',['../struct_p_i_d_settings.html',1,'']]],
-  ['pole_3',['pole',['../class_model.html#aae59507a433e4ad92a20cb1b46261485',1,'Model::pole()'],['../class_model1__10.html#a31909d7425065a04ba283e9c7d55ba6e',1,'Model1_10::pole()'],['../class_model2__5.html#aabbee22161526c86d74b526a11138d78',1,'Model2_5::pole()'],['../class_model3__10.html#af89b2b27e1c7975720d1f4f7676aaac6',1,'Model3_10::pole()']]],
-  ['printtable_4',['printTable',['../simulation_8cpp.html#a5d88e1496760400ee064bef9764ad514',1,'printTable(std::ostream &amp;out, const std::vector&lt; Sample &gt; &amp;data):&#160;simulation.cpp'],['../simulation_8h.html#a5d88e1496760400ee064bef9764ad514',1,'printTable(std::ostream &amp;out, const std::vector&lt; Sample &gt; &amp;data):&#160;simulation.cpp']]]
+  ['readexperiment_0',['readExperiment',['../main_8cpp.html#af668910fe5489dd5ccbcb98bb70efe63',1,'main.cpp']]],
+  ['reset_1',['reset',['../class_model.html#a7a5b37ab2644c27fcdc58299da1e246f',1,'Model::reset()'],['../class_model1__10.html#a376d1d9647730bf867c3350bdcaae8b7',1,'Model1_10::reset()'],['../class_p_i_d_controller.html#ab6adfbffa30414f0a83b95ba999a2fea',1,'PIDController::reset()']]]
 ];
