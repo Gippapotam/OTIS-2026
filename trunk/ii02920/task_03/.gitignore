@@ -1,0 +1,5 @@
+/build/
+/result.csv
+/graph.svg
+/test_report.txt
+.DS_Store

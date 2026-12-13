@@ -1,0 +1,164 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ОТИС · Лабораторная работа № 3: Исходный файл simulation.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ОТИС · Лабораторная работа № 3<span id="projectnumber">&#160;Вариант 25</span>
+   </div>
+   <div id="projectbrief">ПИД-регулятор температуры · Плисюк К. В. · ИИ-29</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>src</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">simulation.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="simulation_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="_model_8h.html">Model.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="_p_i_d_controller_8h.html">PIDController.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;iosfwd&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">   12</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a> { Fixed, UntilTolerance };</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="struct_experiment.html">   15</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_experiment.html">Experiment</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="struct_experiment.html#a3885812488c205405fcf0384594ae6eb">   16</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_experiment.html#a3885812488c205405fcf0384594ae6eb">target</a> = 10;       </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="struct_experiment.html#a54937b35b76dc1442ee4f10435530c8f">   17</a></span>    <a class="code hl_enumeration" href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a> <a class="code hl_variable" href="struct_experiment.html#a54937b35b76dc1442ee4f10435530c8f">mode</a> = Mode::Fixed;  </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="struct_experiment.html#a17482c2b05d46ac8ea76c972939144d6">   18</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_experiment.html#a17482c2b05d46ac8ea76c972939144d6">steps</a> = 30;           </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="struct_experiment.html#ae39ab91705edef4f6df77bb4649e9567">   19</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_experiment.html#ae39ab91705edef4f6df77bb4649e9567">epsilon</a> = 0.05;    </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>};</div>
+</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="struct_sample.html">   23</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_sample.html">Sample</a> {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_sample.html#ae0574203f1bfff970da1f36628f3b204">   24</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_sample.html#ae0574203f1bfff970da1f36628f3b204">k</a>;                    </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="struct_sample.html#a18168a190b425553aeb40fe9fe0aa16f">   25</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_sample.html#a18168a190b425553aeb40fe9fe0aa16f">t</a>;                 </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="struct_sample.html#a926ab505c512605b82bafbb3da44b900">   26</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_sample.html#a926ab505c512605b82bafbb3da44b900">w</a>;                 </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="struct_sample.html#a5d632ca5366a90bf895d8d8f3c2356f0">   27</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_sample.html#a5d632ca5366a90bf895d8d8f3c2356f0">y</a>;                 </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="struct_sample.html#a562f2b779089d541912fea9f4948f4c7">   28</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_sample.html#a562f2b779089d541912fea9f4948f4c7">e</a>;                 </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="struct_sample.html#affd13ffe9b9ab939cc52961de216ae58">   29</a></span>    std::optional&lt;double&gt; <a class="code hl_variable" href="struct_sample.html#affd13ffe9b9ab939cc52961de216ae58">u</a>;  </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>};</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>std::vector&lt;Sample&gt; <a class="code hl_function" href="simulation_8cpp.html#a5510d1a06211d04b87aee9090ee57211">simulate</a>(<a class="code hl_class" href="class_model.html">Model</a>&amp; model, <a class="code hl_struct" href="struct_p_i_d_settings.html">PIDSettings</a> settings, <a class="code hl_struct" href="struct_experiment.html">Experiment</a> experiment);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keywordtype">void</span> <a class="code hl_function" href="simulation_8cpp.html#a5198ddec66cf0a455f9800b392b86c90">writeCSV</a>(std::ostream&amp; out, <span class="keyword">const</span> std::vector&lt;Sample&gt;&amp; data);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keywordtype">void</span> <a class="code hl_function" href="simulation_8cpp.html#a5d88e1496760400ee064bef9764ad514">printTable</a>(std::ostream&amp; out, <span class="keyword">const</span> std::vector&lt;Sample&gt;&amp; data);</div>
+<div class="ttc" id="a_model_8h_html"><div class="ttname"><a href="_model_8h.html">Model.h</a></div><div class="ttdoc">Математические модели варианта 25 из лабораторной работы № 1.</div></div>
+<div class="ttc" id="a_p_i_d_controller_8h_html"><div class="ttname"><a href="_p_i_d_controller_8h.html">PIDController.h</a></div><div class="ttdoc">Дискретный регулятор в форме приращений.</div></div>
+<div class="ttc" id="aclass_model_html"><div class="ttname"><a href="class_model.html">Model</a></div><div class="ttdoc">Общий интерфейс объекта управления. Перед первым шагом температура равна y0.</div><div class="ttdef"><b>Определения</b> <a href="_model_8h_source.html#l00009">Model.h:9</a></div></div>
+<div class="ttc" id="asimulation_8cpp_html_a5198ddec66cf0a455f9800b392b86c90"><div class="ttname"><a href="simulation_8cpp.html#a5198ddec66cf0a455f9800b392b86c90">writeCSV</a></div><div class="ttdeci">void writeCSV(std::ostream &amp;out, const std::vector&lt; Sample &gt; &amp;data)</div><div class="ttdoc">Сохраняет все отсчёты без округления до экранной точности.</div><div class="ttdef"><b>Определения</b> <a href="simulation_8cpp_source.html#l00038">simulation.cpp:38</a></div></div>
+<div class="ttc" id="asimulation_8cpp_html_a5510d1a06211d04b87aee9090ee57211"><div class="ttname"><a href="simulation_8cpp.html#a5510d1a06211d04b87aee9090ee57211">simulate</a></div><div class="ttdeci">std::vector&lt; Sample &gt; simulate(Model &amp;model, PIDSettings settings, Experiment experiment)</div><div class="ttdoc">Моделирует замкнутый контур с начального состояния объекта.</div><div class="ttdef"><b>Определения</b> <a href="simulation_8cpp_source.html#l00009">simulation.cpp:9</a></div></div>
+<div class="ttc" id="asimulation_8cpp_html_a5d88e1496760400ee064bef9764ad514"><div class="ttname"><a href="simulation_8cpp.html#a5d88e1496760400ee064bef9764ad514">printTable</a></div><div class="ttdeci">void printTable(std::ostream &amp;out, const std::vector&lt; Sample &gt; &amp;data)</div><div class="ttdoc">Выводит выровненную таблицу, сокращая длинные расчёты только на экране.</div><div class="ttdef"><b>Определения</b> <a href="simulation_8cpp_source.html#l00047">simulation.cpp:47</a></div></div>
+<div class="ttc" id="asimulation_8h_html_a46c8a310cf4c094f8c80e1cb8dc1f911"><div class="ttname"><a href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a></div><div class="ttdeci">Mode</div><div class="ttdoc">Режимы А и Б.</div><div class="ttdef"><b>Определения</b> <a href="#l00012">simulation.h:12</a></div></div>
+<div class="ttc" id="astruct_experiment_html"><div class="ttname"><a href="struct_experiment.html">Experiment</a></div><div class="ttdoc">В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность.</div><div class="ttdef"><b>Определения</b> <a href="#l00015">simulation.h:15</a></div></div>
+<div class="ttc" id="astruct_experiment_html_a17482c2b05d46ac8ea76c972939144d6"><div class="ttname"><a href="struct_experiment.html#a17482c2b05d46ac8ea76c972939144d6">Experiment::steps</a></div><div class="ttdeci">int steps</div><div class="ttdoc">Максимальное число переходов.</div><div class="ttdef"><b>Определения</b> <a href="#l00018">simulation.h:18</a></div></div>
+<div class="ttc" id="astruct_experiment_html_a3885812488c205405fcf0384594ae6eb"><div class="ttname"><a href="struct_experiment.html#a3885812488c205405fcf0384594ae6eb">Experiment::target</a></div><div class="ttdeci">double target</div><div class="ttdoc">Заданная температура.</div><div class="ttdef"><b>Определения</b> <a href="#l00016">simulation.h:16</a></div></div>
+<div class="ttc" id="astruct_experiment_html_a54937b35b76dc1442ee4f10435530c8f"><div class="ttname"><a href="struct_experiment.html#a54937b35b76dc1442ee4f10435530c8f">Experiment::mode</a></div><div class="ttdeci">Mode mode</div><div class="ttdoc">Правило остановки.</div><div class="ttdef"><b>Определения</b> <a href="#l00017">simulation.h:17</a></div></div>
+<div class="ttc" id="astruct_experiment_html_ae39ab91705edef4f6df77bb4649e9567"><div class="ttname"><a href="struct_experiment.html#ae39ab91705edef4f6df77bb4649e9567">Experiment::epsilon</a></div><div class="ttdeci">double epsilon</div><div class="ttdoc">Допустимая абсолютная ошибка для режима Б.</div><div class="ttdef"><b>Определения</b> <a href="#l00019">simulation.h:19</a></div></div>
+<div class="ttc" id="astruct_p_i_d_settings_html"><div class="ttname"><a href="struct_p_i_d_settings.html">PIDSettings</a></div><div class="ttdoc">Параметры регулятора и пределы исполнительного устройства.</div><div class="ttdef"><b>Определения</b> <a href="_p_i_d_controller_8h_source.html#l00010">PIDController.h:10</a></div></div>
+<div class="ttc" id="astruct_sample_html"><div class="ttname"><a href="struct_sample.html">Sample</a></div><div class="ttdoc">Одна строка таблицы. Последняя строка не содержит нового управления.</div><div class="ttdef"><b>Определения</b> <a href="#l00023">simulation.h:23</a></div></div>
+<div class="ttc" id="astruct_sample_html_a18168a190b425553aeb40fe9fe0aa16f"><div class="ttname"><a href="struct_sample.html#a18168a190b425553aeb40fe9fe0aa16f">Sample::t</a></div><div class="ttdeci">double t</div><div class="ttdoc">Момент времени.</div><div class="ttdef"><b>Определения</b> <a href="#l00025">simulation.h:25</a></div></div>
+<div class="ttc" id="astruct_sample_html_a562f2b779089d541912fea9f4948f4c7"><div class="ttname"><a href="struct_sample.html#a562f2b779089d541912fea9f4948f4c7">Sample::e</a></div><div class="ttdeci">double e</div><div class="ttdoc">Ошибка w - y.</div><div class="ttdef"><b>Определения</b> <a href="#l00028">simulation.h:28</a></div></div>
+<div class="ttc" id="astruct_sample_html_a5d632ca5366a90bf895d8d8f3c2356f0"><div class="ttname"><a href="struct_sample.html#a5d632ca5366a90bf895d8d8f3c2356f0">Sample::y</a></div><div class="ttdeci">double y</div><div class="ttdoc">Температура до воздействия.</div><div class="ttdef"><b>Определения</b> <a href="#l00027">simulation.h:27</a></div></div>
+<div class="ttc" id="astruct_sample_html_a926ab505c512605b82bafbb3da44b900"><div class="ttname"><a href="struct_sample.html#a926ab505c512605b82bafbb3da44b900">Sample::w</a></div><div class="ttdeci">double w</div><div class="ttdoc">Задание.</div><div class="ttdef"><b>Определения</b> <a href="#l00026">simulation.h:26</a></div></div>
+<div class="ttc" id="astruct_sample_html_ae0574203f1bfff970da1f36628f3b204"><div class="ttname"><a href="struct_sample.html#ae0574203f1bfff970da1f36628f3b204">Sample::k</a></div><div class="ttdeci">int k</div><div class="ttdoc">Номер отсчёта.</div><div class="ttdef"><b>Определения</b> <a href="#l00024">simulation.h:24</a></div></div>
+<div class="ttc" id="astruct_sample_html_affd13ffe9b9ab939cc52961de216ae58"><div class="ttname"><a href="struct_sample.html#affd13ffe9b9ab939cc52961de216ae58">Sample::u</a></div><div class="ttdeci">std::optional&lt; double &gt; u</div><div class="ttdoc">Воздействие на интервале от k до k+1.</div><div class="ttdef"><b>Определения</b> <a href="#l00029">simulation.h:29</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

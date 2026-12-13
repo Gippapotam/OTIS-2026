@@ -1,0 +1,263 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ОТИС · Лабораторная работа № 3: Класс Model3_10</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ОТИС · Лабораторная работа № 3<span id="projectnumber">&#160;Вариант 25</span>
+   </div>
+   <div id="projectbrief">ПИД-регулятор температуры · Плисюк К. В. · ИИ-29</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="class_model3__10-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Model3_10</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Модель 3.10. Уравнение с постоянным смещением решается методом Эйлера.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_model_8h_source.html">Model.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:Model3_10:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_model3__10.png" usemap="#Model3_5F10_map" alt=""/>
+  <map id="Model3_5F10_map" name="Model3_5F10_map">
+<area href="class_model.html" title="Общий интерфейс объекта управления. Перед первым шагом температура равна y0." alt="Model" shape="rect" coords="0,0,75,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a3530dfac332615d34874df9519eb92d0" id="r_a3530dfac332615d34874df9519eb92d0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3530dfac332615d34874df9519eb92d0">Model3_10</a> (double a, double b, double dt, double y0=0)</td></tr>
+<tr class="memdesc:a3530dfac332615d34874df9519eb92d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт коэффициенты, положительный шаг интегрирования и начальную температуру.  <br /></td></tr>
+<tr class="memitem:a0e8e16c3bfa1fb23953c01de73a2b69c" id="r_a0e8e16c3bfa1fb23953c01de73a2b69c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a0e8e16c3bfa1fb23953c01de73a2b69c">next</a> (double u) override</td></tr>
+<tr class="memdesc:a0e8e16c3bfa1fb23953c01de73a2b69c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет один шаг для производной dy/dt = -a*y + b + u.  <br /></td></tr>
+<tr class="memitem:af89b2b27e1c7975720d1f4f7676aaac6" id="r_af89b2b27e1c7975720d1f4f7676aaac6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#af89b2b27e1c7975720d1f4f7676aaac6">pole</a> () const override</td></tr>
+<tr class="memdesc:af89b2b27e1c7975720d1f4f7676aaac6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает множитель схемы Эйлера, равный 1 - a*dt.  <br /></td></tr>
+<tr class="inherit_header pub_methods_class_model"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_model.html">Model</a></td></tr>
+<tr class="memitem:af74a870d8ee62af74b993057501a262e pub_methods_class_model" id="r_af74a870d8ee62af74b993057501a262e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#af74a870d8ee62af74b993057501a262e">Model</a> (double y0)</td></tr>
+<tr class="memdesc:af74a870d8ee62af74b993057501a262e pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт объект с начальной температурой y0.  <br /></td></tr>
+<tr class="memitem:a7a5b37ab2644c27fcdc58299da1e246f pub_methods_class_model" id="r_a7a5b37ab2644c27fcdc58299da1e246f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a7a5b37ab2644c27fcdc58299da1e246f">reset</a> ()</td></tr>
+<tr class="memdesc:a7a5b37ab2644c27fcdc58299da1e246f pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Восстанавливает начальную температуру перед новым опытом.  <br /></td></tr>
+<tr class="memitem:a29e4fd1a3f32b6df2814e2b9fb5dfacb pub_methods_class_model" id="r_a29e4fd1a3f32b6df2814e2b9fb5dfacb"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a29e4fd1a3f32b6df2814e2b9fb5dfacb">value</a> () const</td></tr>
+<tr class="memdesc:a29e4fd1a3f32b6df2814e2b9fb5dfacb pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает <a class="el" href="class_model.html#ae9c25dfc4135e5a297fafb3ee9067991" title="Последнее рассчитанное значение.">y(k)</a> до следующего воздействия.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pro_attribs_class_model"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_model.html">Model</a></td></tr>
+<tr class="memitem:a818053ffe5b906441c254c568b361ee0 pro_attribs_class_model" id="r_a818053ffe5b906441c254c568b361ee0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#a818053ffe5b906441c254c568b361ee0">initialY</a></td></tr>
+<tr class="memdesc:a818053ffe5b906441c254c568b361ee0 pro_attribs_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Исходная температура.  <br /></td></tr>
+<tr class="memitem:ae9c25dfc4135e5a297fafb3ee9067991 pro_attribs_class_model" id="r_ae9c25dfc4135e5a297fafb3ee9067991"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_model.html#ae9c25dfc4135e5a297fafb3ee9067991">y</a></td></tr>
+<tr class="memdesc:ae9c25dfc4135e5a297fafb3ee9067991 pro_attribs_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Последнее рассчитанное значение.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Модель 3.10. Уравнение с постоянным смещением решается методом Эйлера. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00069">69</a></p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a3530dfac332615d34874df9519eb92d0" name="a3530dfac332615d34874df9519eb92d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3530dfac332615d34874df9519eb92d0">&#9670;&#160;</a></span>Model3_10()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Model3_10::Model3_10 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y0</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Задаёт коэффициенты, положительный шаг интегрирования и начальную температуру. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00073">73</a></p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a0e8e16c3bfa1fb23953c01de73a2b69c" name="a0e8e16c3bfa1fb23953c01de73a2b69c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e8e16c3bfa1fb23953c01de73a2b69c">&#9670;&#160;</a></span>next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Model3_10::next </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>u</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выполняет один шаг для производной dy/dt = -a*y + b + u. </p>
+
+<p>Замещает <a class="el" href="class_model.html#a6172c55a4f22be390e48af04d279806d">Model</a>.</p>
+
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00079">79</a></p>
+
+</div>
+</div>
+<a id="af89b2b27e1c7975720d1f4f7676aaac6" name="af89b2b27e1c7975720d1f4f7676aaac6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af89b2b27e1c7975720d1f4f7676aaac6">&#9670;&#160;</a></span>pole()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Model3_10::pole </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает множитель схемы Эйлера, равный 1 - a*dt. </p>
+
+<p>Замещает <a class="el" href="class_model.html#aae59507a433e4ad92a20cb1b46261485">Model</a>.</p>
+
+<p class="definition">См. определение в файле <a class="el" href="_model_8h_source.html">Model.h</a> строка <a class="el" href="_model_8h_source.html#l00084">84</a></p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li><a class="el" href="_model_8h_source.html">Model.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

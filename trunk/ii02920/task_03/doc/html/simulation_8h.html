@@ -1,0 +1,261 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ОТИС · Лабораторная работа № 3: Файл simulation.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ОТИС · Лабораторная работа № 3<span id="projectnumber">&#160;Вариант 25</span>
+   </div>
+   <div id="projectbrief">ПИД-регулятор температуры · Плисюк К. В. · ИИ-29</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>src</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#enum-members">Перечисления</a> &#124;
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл simulation.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Параметры эксперимента и формат результатов.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="_model_8h_source.html">Model.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_p_i_d_controller_8h_source.html">PIDController.h</a>&quot;</code><br />
+<code>#include &lt;iosfwd&gt;</code><br />
+<code>#include &lt;optional&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+</div>
+<p><a href="simulation_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:Experiment" id="r_Experiment"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_experiment.html">Experiment</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность.  <a href="struct_experiment.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:Sample" id="r_Sample"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sample.html">Sample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Одна строка таблицы. Последняя строка не содержит нового управления.  <a href="struct_sample.html#details">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Перечисления</h2></td></tr>
+<tr class="memitem:a46c8a310cf4c094f8c80e1cb8dc1f911" id="r_a46c8a310cf4c094f8c80e1cb8dc1f911"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a> { <b>Fixed</b>
+, <b>UntilTolerance</b>
+ }</td></tr>
+<tr class="memdesc:a46c8a310cf4c094f8c80e1cb8dc1f911"><td class="mdescLeft">&#160;</td><td class="mdescRight">Режимы А и Б.  <a href="#a46c8a310cf4c094f8c80e1cb8dc1f911">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a5510d1a06211d04b87aee9090ee57211" id="r_a5510d1a06211d04b87aee9090ee57211"><td class="memItemLeft">std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5510d1a06211d04b87aee9090ee57211">simulate</a> (<a class="el" href="class_model.html">Model</a> &amp;model, <a class="el" href="struct_p_i_d_settings.html">PIDSettings</a> settings, <a class="el" href="struct_experiment.html">Experiment</a> experiment)</td></tr>
+<tr class="memdesc:a5510d1a06211d04b87aee9090ee57211"><td class="mdescLeft">&#160;</td><td class="mdescRight">Моделирует замкнутый контур с начального состояния объекта.  <br /></td></tr>
+<tr class="memitem:a5198ddec66cf0a455f9800b392b86c90" id="r_a5198ddec66cf0a455f9800b392b86c90"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5198ddec66cf0a455f9800b392b86c90">writeCSV</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;data)</td></tr>
+<tr class="memdesc:a5198ddec66cf0a455f9800b392b86c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет все отсчёты без округления до экранной точности.  <br /></td></tr>
+<tr class="memitem:a5d88e1496760400ee064bef9764ad514" id="r_a5d88e1496760400ee064bef9764ad514"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d88e1496760400ee064bef9764ad514">printTable</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;data)</td></tr>
+<tr class="memdesc:a5d88e1496760400ee064bef9764ad514"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит выровненную таблицу, сокращая длинные расчёты только на экране.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Параметры эксперимента и формат результатов. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a></p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a46c8a310cf4c094f8c80e1cb8dc1f911" name="a46c8a310cf4c094f8c80e1cb8dc1f911"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46c8a310cf4c094f8c80e1cb8dc1f911">&#9670;&#160;</a></span>Mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Режимы А и Б. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00012">12</a></p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a5d88e1496760400ee064bef9764ad514" name="a5d88e1496760400ee064bef9764ad514"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d88e1496760400ee064bef9764ad514">&#9670;&#160;</a></span>printTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void printTable </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выводит выровненную таблицу, сокращая длинные расчёты только на экране. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00047">47</a></p>
+
+</div>
+</div>
+<a id="a5510d1a06211d04b87aee9090ee57211" name="a5510d1a06211d04b87aee9090ee57211"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5510d1a06211d04b87aee9090ee57211">&#9670;&#160;</a></span>simulate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; simulate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_model.html">Model</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>model</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_p_i_d_settings.html">PIDSettings</a></td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_experiment.html">Experiment</a></td>          <td class="paramname"><span class="paramname"><em>experiment</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Моделирует замкнутый контур с начального состояния объекта. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00009">9</a></p>
+
+</div>
+</div>
+<a id="a5198ddec66cf0a455f9800b392b86c90" name="a5198ddec66cf0a455f9800b392b86c90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5198ddec66cf0a455f9800b392b86c90">&#9670;&#160;</a></span>writeCSV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void writeCSV </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сохраняет все отсчёты без округления до экранной точности. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00038">38</a></p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

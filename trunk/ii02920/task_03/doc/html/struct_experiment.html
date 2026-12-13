@@ -1,0 +1,207 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ОТИС · Лабораторная работа № 3: Структура Experiment</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">ОТИС · Лабораторная работа № 3<span id="projectnumber">&#160;Вариант 25</span>
+   </div>
+   <div id="projectbrief">ПИД-регулятор температуры · Плисюк К. В. · ИИ-29</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="struct_experiment-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура Experiment</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="simulation_8h_source.html">simulation.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a3885812488c205405fcf0384594ae6eb" id="r_a3885812488c205405fcf0384594ae6eb"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a3885812488c205405fcf0384594ae6eb">target</a> = 10</td></tr>
+<tr class="memdesc:a3885812488c205405fcf0384594ae6eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Заданная температура.  <br /></td></tr>
+<tr class="memitem:a54937b35b76dc1442ee4f10435530c8f" id="r_a54937b35b76dc1442ee4f10435530c8f"><td class="memItemLeft"><a class="el" href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a54937b35b76dc1442ee4f10435530c8f">mode</a> = Mode::Fixed</td></tr>
+<tr class="memdesc:a54937b35b76dc1442ee4f10435530c8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Правило остановки.  <br /></td></tr>
+<tr class="memitem:a17482c2b05d46ac8ea76c972939144d6" id="r_a17482c2b05d46ac8ea76c972939144d6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a17482c2b05d46ac8ea76c972939144d6">steps</a> = 30</td></tr>
+<tr class="memdesc:a17482c2b05d46ac8ea76c972939144d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное число переходов.  <br /></td></tr>
+<tr class="memitem:ae39ab91705edef4f6df77bb4649e9567" id="r_ae39ab91705edef4f6df77bb4649e9567"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ae39ab91705edef4f6df77bb4649e9567">epsilon</a> = 0.05</td></tr>
+<tr class="memdesc:ae39ab91705edef4f6df77bb4649e9567"><td class="mdescLeft">&#160;</td><td class="mdescRight">Допустимая абсолютная ошибка для режима Б.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00015">15</a></p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ae39ab91705edef4f6df77bb4649e9567" name="ae39ab91705edef4f6df77bb4649e9567"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae39ab91705edef4f6df77bb4649e9567">&#9670;&#160;</a></span>epsilon</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Experiment::epsilon = 0.05</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Допустимая абсолютная ошибка для режима Б. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00019">19</a></p>
+
+</div>
+</div>
+<a id="a54937b35b76dc1442ee4f10435530c8f" name="a54937b35b76dc1442ee4f10435530c8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54937b35b76dc1442ee4f10435530c8f">&#9670;&#160;</a></span>mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="simulation_8h.html#a46c8a310cf4c094f8c80e1cb8dc1f911">Mode</a> Experiment::mode = Mode::Fixed</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Правило остановки. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00017">17</a></p>
+
+</div>
+</div>
+<a id="a17482c2b05d46ac8ea76c972939144d6" name="a17482c2b05d46ac8ea76c972939144d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17482c2b05d46ac8ea76c972939144d6">&#9670;&#160;</a></span>steps</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Experiment::steps = 30</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Максимальное число переходов. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00018">18</a></p>
+
+</div>
+</div>
+<a id="a3885812488c205405fcf0384594ae6eb" name="a3885812488c205405fcf0384594ae6eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3885812488c205405fcf0384594ae6eb">&#9670;&#160;</a></span>target</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Experiment::target = 10</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Заданная температура. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="simulation_8h_source.html">simulation.h</a> строка <a class="el" href="simulation_8h_source.html#l00016">16</a></p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li><a class="el" href="simulation_8h_source.html">simulation.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

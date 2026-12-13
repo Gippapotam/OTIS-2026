@@ -1,0 +1,47 @@
+Test project build
+      Start  1: PID.FirstSignal
+ 1/21 Test  #1: PID.FirstSignal ................................   Passed    0.01 sec
+      Start  2: PID.UsesTwoPreviousErrors
+ 2/21 Test  #2: PID.UsesTwoPreviousErrors ......................   Passed    0.01 sec
+      Start  3: PID.IntegralScalesWithTime
+ 3/21 Test  #3: PID.IntegralScalesWithTime .....................   Passed    0.01 sec
+      Start  4: PID.LimitsAndRecovery
+ 4/21 Test  #4: PID.LimitsAndRecovery ..........................   Passed    0.01 sec
+      Start  5: PID.ResetClearsMemory
+ 5/21 Test  #5: PID.ResetClearsMemory ..........................   Passed    0.01 sec
+      Start  6: PID.RejectsInvalidSettings
+ 6/21 Test  #6: PID.RejectsInvalidSettings .....................   Passed    0.01 sec
+      Start  7: Plant.DelayIsExactlyTwoSteps
+ 7/21 Test  #7: Plant.DelayIsExactlyTwoSteps ...................   Passed    0.01 sec
+      Start  8: Plant.ResetRestoresTemperatureAndHistory
+ 8/21 Test  #8: Plant.ResetRestoresTemperatureAndHistory .......   Passed    0.01 sec
+      Start  9: Plant.NonlinearSignAndSaturation
+ 9/21 Test  #9: Plant.NonlinearSignAndSaturation ...............   Passed    0.01 sec
+      Start 10: Plant.EulerWithConstantOffset
+10/21 Test #10: Plant.EulerWithConstantOffset ..................   Passed    0.01 sec
+      Start 11: Loop.FixedModeIncludesBothEndpoints
+11/21 Test #11: Loop.FixedModeIncludesBothEndpoints ............   Passed    0.01 sec
+      Start 12: Loop.FirstFiveStepsByHand
+12/21 Test #12: Loop.FirstFiveStepsByHand ......................   Passed    0.01 sec
+      Start 13: Loop.ToleranceStopsAtFirstHit
+13/21 Test #13: Loop.ToleranceStopsAtFirstHit ..................   Passed    0.01 sec
+      Start 14: Loop.ChecksInitialErrorBeforeApplyingControl
+14/21 Test #14: Loop.ChecksInitialErrorBeforeApplyingControl ...   Passed    0.01 sec
+      Start 15: Loop.ToleranceIsStrictAndAbsolute
+15/21 Test #15: Loop.ToleranceIsStrictAndAbsolute ..............   Passed    0.01 sec
+      Start 16: Loop.UnreachableTargetStopsAtLimit
+16/21 Test #16: Loop.UnreachableTargetStopsAtLimit .............   Passed    0.01 sec
+      Start 17: Loop.NonlinearEquilibrium
+17/21 Test #17: Loop.NonlinearEquilibrium ......................   Passed    0.01 sec
+      Start 18: Loop.EulerEquilibrium
+18/21 Test #18: Loop.EulerEquilibrium ..........................   Passed    0.01 sec
+      Start 19: Loop.InvalidStopConditions
+19/21 Test #19: Loop.InvalidStopConditions .....................   Passed    0.01 sec
+      Start 20: Loop.DetectsOverflow
+20/21 Test #20: Loop.DetectsOverflow ...........................   Passed    0.01 sec
+      Start 21: Output.CSVHasNoExtraControlAtEndpoint
+21/21 Test #21: Output.CSVHasNoExtraControlAtEndpoint ..........   Passed    0.01 sec
+
+100% tests passed out of 21
+
+Total Test time (real) =   0.37 sec
