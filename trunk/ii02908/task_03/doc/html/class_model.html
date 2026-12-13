@@ -1,0 +1,232 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PID Control System: Класс Model</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">PID Control System
+   </div>
+   <div id="projectbrief">Симуляция системы ПИД-управления</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_model.html','','class_model-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Model<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Абстрактный базовый класс модели объекта управления.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="models_8h_source.html">models.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:Model:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_model.png" usemap="#Model_map" alt=""/>
+  <map id="Model_map" name="Model_map">
+<area href="class_differential_model.html" title="Дифференциальная модель, интегрируемая методом Эйлера." alt="DifferentialModel" shape="rect" coords="0,56,109,80"/>
+<area href="class_linear_model.html" title="Линейная дискретная модель второго порядка." alt="LinearModel" shape="rect" coords="119,56,228,80"/>
+<area href="class_nonlinear_model.html" title="Нелинейная модель." alt="NonlinearModel" shape="rect" coords="238,56,347,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a2760860942f4f0f4af29099508dce374" id="r_a2760860942f4f0f4af29099508dce374"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#a2760860942f4f0f4af29099508dce374">step</a> (double u)=0</td></tr>
+<tr class="memdesc:a2760860942f4f0f4af29099508dce374"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет один шаг модели с заданным управляющим воздействием.  <br /></td></tr>
+<tr class="memitem:a6e2f20f21dccde450c3eb1b8eef3126b" id="r_a6e2f20f21dccde450c3eb1b8eef3126b"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a6e2f20f21dccde450c3eb1b8eef3126b">reset</a> ()=0</td></tr>
+<tr class="memdesc:a6e2f20f21dccde450c3eb1b8eef3126b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает внутреннее состояние модели перед новым запуском.  <br /></td></tr>
+<tr class="memitem:a2efbe4ec768191fa70ad86f260ec2fd6" id="r_a2efbe4ec768191fa70ad86f260ec2fd6"><td class="memItemLeft"><a id="a2efbe4ec768191fa70ad86f260ec2fd6" name="a2efbe4ec768191fa70ad86f260ec2fd6"></a>
+virtual&#160;</td><td class="memItemRight"><b>~Model</b> ()=default</td></tr>
+<tr class="memdesc:a2efbe4ec768191fa70ad86f260ec2fd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виртуальный деструктор по умолчанию. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Абстрактный базовый класс модели объекта управления. </p>
+<p>Определяет интерфейс, которому должны соответствовать все модели: выполнение одного шага и сброс состояния. Благодаря полиморфизму функция <a class="el" href="models_8cpp.html#af2abeef045254ef377a7a10fecf2cf21" title="Запускает симуляцию замкнутой системы с ПИД-регулятором.">runSimulation()</a> может работать с любой моделью через указатель Model*. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a6e2f20f21dccde450c3eb1b8eef3126b" name="a6e2f20f21dccde450c3eb1b8eef3126b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e2f20f21dccde450c3eb1b8eef3126b">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Model::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сбрасывает внутреннее состояние модели перед новым запуском. </p>
+
+<p>Замещается в <a class="el" href="class_differential_model.html#a560ca055e93fdedaf1d0285241a659de">DifferentialModel</a>, <a class="el" href="class_linear_model.html#a1f8df36ea5520a4413c463e108b777c3">LinearModel</a> и <a class="el" href="class_nonlinear_model.html#aa84578abfecd36cc10c29e0d4c3b0e05">NonlinearModel</a>.</p>
+
+</div>
+</div>
+<a id="a2760860942f4f0f4af29099508dce374" name="a2760860942f4f0f4af29099508dce374"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2760860942f4f0f4af29099508dce374">&#9670;&#160;</a></span>step()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double Model::step </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>u</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выполняет один шаг модели с заданным управляющим воздействием. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">u</td><td>Управляющее воздействие на текущем шаге. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новое состояние объекта <picture><source srcset="form_21_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ y $" src="form_21.png"/></picture>. </dd></dl>
+
+<p>Замещается в <a class="el" href="class_differential_model.html#a21163637d084db0f18bd3b70d32a1e0c">DifferentialModel</a>, <a class="el" href="class_linear_model.html#a085e89bf9980273e3bff5b3523aab6d7">LinearModel</a> и <a class="el" href="class_nonlinear_model.html#a88d25bd34277f9562c9a2f8cbf54970f">NonlinearModel</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li>src/<a class="el" href="models_8h_source.html">models.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_model.html">Model</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

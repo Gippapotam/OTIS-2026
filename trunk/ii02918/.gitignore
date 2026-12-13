@@ -1,0 +1,19 @@
+# Сгенерированные файлы покрытия
+coverage.*
+coverage.html
+*.css
+*.js
+*.gcda
+*.gcno
+
+# Папки сборки
+build/
+out/
+
+# Результаты симуляции
+result.csv
+result_plot.png
+
+build/
+result.csv
+result_plot.png

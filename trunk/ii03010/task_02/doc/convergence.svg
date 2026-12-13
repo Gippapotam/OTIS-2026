@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="456" viewBox="0 0 760 456" role="img" aria-labelledby="title">
+<title id="title">Simulated output by step</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI, sans-serif" fill="#202b39" font-size="13">
+<text x="86" y="34" font-size="22" font-weight="600">Simulated output by step</text>
+<path d="M 86 57 H 113" stroke="#1769aa" stroke-width="3"/><text x="121" y="62">Simulated y</text>
+<path d="M 239 57 H 266" stroke="#a64308" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="274" y="62">Equilibrium y = 4</text>
+<path d="M 86 101.1667 H 724" stroke="#dce4ec"/>
+<text text-anchor="end" x="76" y="105.1667">4</text>
+<path d="M 86 161.6 H 724" stroke="#dce4ec"/>
+<text text-anchor="end" x="76" y="165.6">3</text>
+<path d="M 86 222 H 724" stroke="#dce4ec"/>
+<text text-anchor="end" x="76" y="226">2</text>
+<path d="M 86 282.4 H 724" stroke="#dce4ec"/>
+<text text-anchor="end" x="76" y="286.4">1</text>
+<path d="M 86 342.8 H 724" stroke="#dce4ec"/>
+<text text-anchor="end" x="76" y="346.8">0</text>
+<path d="M 86 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="86" y="389">0</text>
+<path d="M 213.6 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="213.6" y="389">4</text>
+<path d="M 341.2 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="341.2" y="389">8</text>
+<path d="M 468.8 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="468.8" y="389">12</text>
+<path d="M 596.4 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="596.4" y="389">16</text>
+<path d="M 724 77 V 371" stroke="#dce4ec"/>
+<text text-anchor="middle" x="724" y="389">20</text>
+<path d="M 86 77 V 367 H 724" fill="none" stroke="#536272"/>
+<text x="405" y="422" text-anchor="middle">Step</text>
+<text x="21" y="222" text-anchor="middle" transform="rotate(-90 21 222)">Output y</text>
+<path d="M 86 101.2 H 724" stroke="#a64308" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="86,342.8333 117.9,342.8333 149.8,342.8333 181.7,222 213.6,161.5833 245.5,131.375 277.4,116.2708 309.3,108.7188 341.2,104.9427 373.1,103.0547 405,102.1107 436.9,101.6387 468.8,101.4027 500.7,101.2847 532.6,101.2257 564.5,101.1962 596.4,101.1814 628.3,101.174 660.2,101.1704 692.1,101.1685 724,101.1676" fill="none" stroke="#1769aa" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>

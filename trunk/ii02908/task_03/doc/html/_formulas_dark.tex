@@ -1,0 +1,156 @@
+\documentclass{article}
+\usepackage{iftex}
+\usepackage{ifthen}
+\usepackage{epsfig}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\color{white}
+\pagecolor{black}
+\ifPDFTeX
+\usepackage{newunicodechar}
+  \makeatletter
+    \def\doxynewunicodechar#1#2{%
+    \@tempswafalse
+    \edef\nuc@tempa{\detokenize{#1}}%
+    \if\relax\nuc@tempa\relax
+      \nuc@emptyargerr
+    \else
+      \edef\@tempb{\expandafter\@car\nuc@tempa\@nil}%
+      \nuc@check
+      \if@tempswa
+        \@namedef{u8:\nuc@tempa}{#2}%
+      \fi
+    \fi
+  }
+  \makeatother
+  \doxynewunicodechar{⁻}{${}^{-}$}% Superscript minus
+  \doxynewunicodechar{²}{${}^{2}$}% Superscript two
+  \doxynewunicodechar{³}{${}^{3}$}% Superscript three
+
+\fi
+\pagestyle{empty}
+\begin{document}
+$ y[\tau] $
+\pagebreak
+
+$ y[\tau-1] $
+\pagebreak
+
+$ y[\tau+1] $
+\pagebreak
+
+$ y[\tau+1] = a_1 y[\tau] + a_2 y[\tau-1] + b\, u $
+\pagebreak
+
+$ z^2 - a_1 z - a_2 = 0 $
+\pagebreak
+
+$ D \ge 0 $
+\pagebreak
+
+$ |z_1| < 1 $
+\pagebreak
+
+$ |z_2| < 1 $
+\pagebreak
+
+$ D < 0 $
+\pagebreak
+
+$ \sqrt{-a_2} < 1 $
+\pagebreak
+
+$ \tanh(y) $
+\pagebreak
+
+$ u^3 $
+\pagebreak
+
+$ y = a \tanh(y) + b\, u^3 $
+\pagebreak
+
+$ y \leftarrow y + b\, u\, dt $
+\pagebreak
+
+$ e = \text{setpoint} - y $
+\pagebreak
+
+$ |e| \le \varepsilon $
+\pagebreak
+
+$ u = \text{pid->calculate}(e, dt) $
+\pagebreak
+
+$ y = \text{model->step}(u) $
+\pagebreak
+
+\[ y[\tau+1] = a_1 y[\tau] + a_2 y[\tau-1] + b\, u[\tau] \]
+\pagebreak
+
+\[ y[\tau+1] = a \tanh(y[\tau]) + b\, u[\tau]^3 \]
+\pagebreak
+
+$ \frac{dy}{dt} = b\, u $
+\pagebreak
+
+$ y $
+\pagebreak
+
+$ |z_i| < 1 $
+\pagebreak
+
+$ e(k) $
+\pagebreak
+
+$ dt > 0 $
+\pagebreak
+
+$ \Delta P = K_p (e(k) - e(k-1)) $
+\pagebreak
+
+$ \Delta I = K_i e(k) dt $
+\pagebreak
+
+$ \Delta D = \frac{K_d}{dt}(e(k) - 2e(k-1) + e(k-2)) $
+\pagebreak
+
+$ \Delta u = \Delta P + \Delta I + \Delta D $
+\pagebreak
+
+$ u $
+\pagebreak
+
+$ \Delta I $
+\pagebreak
+
+$ \Delta u $
+\pagebreak
+
+\[ \Delta u(k) = K_p \Delta e(k) + K_i e(k) dt + \frac{K_d}{dt} \Delta^2 e(k) \]
+\pagebreak
+
+$ \Delta e(k) = e(k) - e(k-1) $
+\pagebreak
+
+$ \Delta^2 e(k) = e(k) - 2e(k-1) + e(k-2) $
+\pagebreak
+
+$ u(k) = u(k-1) + \Delta u(k) $
+\pagebreak
+
+$ e(k-1) $
+\pagebreak
+
+$ e(k-2) $
+\pagebreak
+
+$ u(k-1) $
+\pagebreak
+
+$ e(k) = \text{setpoint} - y $
+\pagebreak
+
+$ u(k) $
+\pagebreak
+
+\end{document}

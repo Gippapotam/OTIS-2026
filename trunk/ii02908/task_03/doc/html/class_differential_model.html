@@ -1,0 +1,286 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PID Control System: Класс DifferentialModel</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">PID Control System
+   </div>
+   <div id="projectbrief">Симуляция системы ПИД-управления</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_differential_model.html','','class_differential_model-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс DifferentialModel</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Дифференциальная модель, интегрируемая методом Эйлера.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="models_8h_source.html">models.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:DifferentialModel:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_differential_model.png" usemap="#DifferentialModel_map" alt=""/>
+  <map id="DifferentialModel_map" name="DifferentialModel_map">
+<area href="class_model.html" title="Абстрактный базовый класс модели объекта управления." alt="Model" shape="rect" coords="0,0,109,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:aa59f64d5ca3d9fbfd43b201e2ffe5a3a" id="r_aa59f64d5ca3d9fbfd43b201e2ffe5a3a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa59f64d5ca3d9fbfd43b201e2ffe5a3a">DifferentialModel</a> (double b_, double dt_)</td></tr>
+<tr class="memdesc:aa59f64d5ca3d9fbfd43b201e2ffe5a3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор дифференциальной модели.  <br /></td></tr>
+<tr class="memitem:a21163637d084db0f18bd3b70d32a1e0c" id="r_a21163637d084db0f18bd3b70d32a1e0c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a21163637d084db0f18bd3b70d32a1e0c">step</a> (double u) override</td></tr>
+<tr class="memdesc:a21163637d084db0f18bd3b70d32a1e0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет один шаг интегрирования методом Эйлера.  <br /></td></tr>
+<tr class="memitem:a560ca055e93fdedaf1d0285241a659de" id="r_a560ca055e93fdedaf1d0285241a659de"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a560ca055e93fdedaf1d0285241a659de">reset</a> () override</td></tr>
+<tr class="memdesc:a560ca055e93fdedaf1d0285241a659de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает состояние модели (y_curr = 0).  <br /></td></tr>
+<tr class="inherit_header pub_methods_class_model"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_model.html">Model</a></td></tr>
+<tr class="memitem:a2efbe4ec768191fa70ad86f260ec2fd6 pub_methods_class_model" id="r_a2efbe4ec768191fa70ad86f260ec2fd6"><td class="memItemLeft">
+virtual&#160;</td><td class="memItemRight"><b>~Model</b> ()=default</td></tr>
+<tr class="memdesc:a2efbe4ec768191fa70ad86f260ec2fd6 pub_methods_class_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виртуальный деструктор по умолчанию. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ae118f1174c77245cb70bfb947aebbb99" id="r_ae118f1174c77245cb70bfb947aebbb99"><td class="memItemLeft"><a id="ae118f1174c77245cb70bfb947aebbb99" name="ae118f1174c77245cb70bfb947aebbb99"></a>
+double&#160;</td><td class="memItemRight"><b>b</b></td></tr>
+<tr class="memdesc:ae118f1174c77245cb70bfb947aebbb99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Коэффициент усиления по управлению. <br /></td></tr>
+<tr class="memitem:af0d9a51b45406c905abf5ab9db39b2a4" id="r_af0d9a51b45406c905abf5ab9db39b2a4"><td class="memItemLeft"><a id="af0d9a51b45406c905abf5ab9db39b2a4" name="af0d9a51b45406c905abf5ab9db39b2a4"></a>
+double&#160;</td><td class="memItemRight"><b>dt</b></td></tr>
+<tr class="memdesc:af0d9a51b45406c905abf5ab9db39b2a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаг интегрирования по времени. <br /></td></tr>
+<tr class="memitem:a5992ae6a1970d66d1a1d346118ba1132" id="r_a5992ae6a1970d66d1a1d346118ba1132"><td class="memItemLeft"><a id="a5992ae6a1970d66d1a1d346118ba1132" name="a5992ae6a1970d66d1a1d346118ba1132"></a>
+double&#160;</td><td class="memItemRight"><b>y_curr</b> = 0</td></tr>
+<tr class="memdesc:a5992ae6a1970d66d1a1d346118ba1132"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущее состояние. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Дифференциальная модель, интегрируемая методом Эйлера. </p>
+<p>Исходное уравнение <picture><source srcset="form_20_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \frac{dy}{dt} = b\, u $" src="form_20.png"/></picture> приводится к разностному виду <picture><source srcset="form_13_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ y \leftarrow y + b\, u\, dt $" src="form_13.png"/></picture>. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="aa59f64d5ca3d9fbfd43b201e2ffe5a3a" name="aa59f64d5ca3d9fbfd43b201e2ffe5a3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa59f64d5ca3d9fbfd43b201e2ffe5a3a">&#9670;&#160;</a></span>DifferentialModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DifferentialModel::DifferentialModel </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>b_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dt_</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор дифференциальной модели. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">b_</td><td>Коэффициент усиления по управлению. </td></tr>
+    <tr><td class="paramname">dt_</td><td>Шаг интегрирования по времени. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a560ca055e93fdedaf1d0285241a659de" name="a560ca055e93fdedaf1d0285241a659de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a560ca055e93fdedaf1d0285241a659de">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DifferentialModel::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сбрасывает состояние модели (y_curr = 0). </p>
+<p>Сбрасывает состояние дифференциальной модели (y_curr = 0). </p>
+
+<p>Замещает <a class="el" href="class_model.html#a6e2f20f21dccde450c3eb1b8eef3126b">Model</a>.</p>
+
+</div>
+</div>
+<a id="a21163637d084db0f18bd3b70d32a1e0c" name="a21163637d084db0f18bd3b70d32a1e0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21163637d084db0f18bd3b70d32a1e0c">&#9670;&#160;</a></span>step()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double DifferentialModel::step </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>u</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выполняет один шаг интегрирования методом Эйлера. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">u</td><td>Управляющее воздействие. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новое состояние.</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">u</td><td>Управляющее воздействие. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новое состояние.</dd></dl>
+<p>Вычисляет <picture><source srcset="form_13_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ y \leftarrow y + b\, u\, dt $" src="form_13.png"/></picture>. </p>
+
+<p>Замещает <a class="el" href="class_model.html#a2760860942f4f0f4af29099508dce374">Model</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>src/<a class="el" href="models_8h_source.html">models.h</a></li>
+<li>src/<a class="el" href="models_8cpp.html">models.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_differential_model.html">DifferentialModel</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
