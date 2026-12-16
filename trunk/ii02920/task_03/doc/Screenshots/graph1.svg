@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<rect width="1000" height="650" fill="white"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="40" y="42" font-size="26" fill="#152e48" text-anchor="start" font-weight="700">Модель 1.10  ·  ПИД-регулирование</text>
+<text x="955" y="42" font-size="19" fill="#087966" text-anchor="end" font-weight="700">Задание 10 °C</text>
+<line x1="40" y1="63" x2="960" y2="63" stroke="#ccd8e2" stroke-width="1" />
+<text x="40" y="101" font-size="18" fill="#152e48" text-anchor="start" font-weight="700">Температура, °C</text>
+<line x1="112" y1="322.0" x2="956" y2="322.0" stroke="#adbccc" stroke-width="1" />
+<text x="100" y="327.0" font-size="15" fill="#506477" text-anchor="end" font-weight="400">0</text>
+<line x1="112" y1="254.66666666666669" x2="956" y2="254.66666666666669" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="259.6666666666667" font-size="15" fill="#506477" text-anchor="end" font-weight="400">5</text>
+<line x1="112" y1="187.33333333333334" x2="956" y2="187.33333333333334" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="192.33333333333334" font-size="15" fill="#506477" text-anchor="end" font-weight="400">10</text>
+<line x1="112" y1="120.0" x2="956" y2="120.0" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="125.0" font-size="15" fill="#506477" text-anchor="end" font-weight="400">15</text>
+<line x1="112.0" y1="120" x2="112.0" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="112.0" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">0</text>
+<line x1="252.67" y1="120" x2="252.67" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="252.67" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">5</text>
+<line x1="393.33" y1="120" x2="393.33" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="393.33" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">10</text>
+<line x1="534.0" y1="120" x2="534.0" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="534.0" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">15</text>
+<line x1="674.67" y1="120" x2="674.67" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="674.67" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">20</text>
+<line x1="815.33" y1="120" x2="815.33" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="815.33" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">25</text>
+<line x1="956.0" y1="120" x2="956.0" y2="322" stroke="#e2eaf1" stroke-width="1" />
+<text x="956.0" y="344" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">30</text>
+<line x1="664" y1="95" x2="691" y2="95" stroke="#165ec1" stroke-width="3" />
+<text x="700" y="101" font-size="16" fill="#165ec1" text-anchor="start" font-weight="400">Выход y</text>
+<circle cx="112.0" cy="322.0" r="3.4" fill="#165ec1"/>
+<circle cx="140.13" cy="257.36" r="3.4" fill="#165ec1"/>
+<circle cx="168.27" cy="234.52" r="3.4" fill="#165ec1"/>
+<circle cx="196.4" cy="201.31" r="3.4" fill="#165ec1"/>
+<circle cx="224.53" cy="192.67" r="3.4" fill="#165ec1"/>
+<circle cx="252.67" cy="186.96" r="3.4" fill="#165ec1"/>
+<circle cx="280.8" cy="186.83" r="3.4" fill="#165ec1"/>
+<circle cx="308.93" cy="186.68" r="3.4" fill="#165ec1"/>
+<circle cx="337.07" cy="187.11" r="3.4" fill="#165ec1"/>
+<circle cx="365.2" cy="187.22" r="3.4" fill="#165ec1"/>
+<circle cx="393.33" cy="187.32" r="3.4" fill="#165ec1"/>
+<circle cx="421.47" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="449.6" cy="187.34" r="3.4" fill="#165ec1"/>
+<circle cx="477.73" cy="187.34" r="3.4" fill="#165ec1"/>
+<circle cx="505.87" cy="187.34" r="3.4" fill="#165ec1"/>
+<circle cx="534.0" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="562.13" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="590.27" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="618.4" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="646.53" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="674.67" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="702.8" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="730.93" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="759.07" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="787.2" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="815.33" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="843.47" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="871.6" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="899.73" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="927.87" cy="187.33" r="3.4" fill="#165ec1"/>
+<circle cx="956.0" cy="187.33" r="3.4" fill="#165ec1"/>
+<polyline points="112.0,322.0 140.13,257.36 168.27,234.52 196.4,201.31 224.53,192.67 252.67,186.96 280.8,186.83 308.93,186.68 337.07,187.11 365.2,187.22 393.33,187.32 421.47,187.33 449.6,187.34 477.73,187.34 505.87,187.34 534.0,187.33 562.13,187.33 590.27,187.33 618.4,187.33 646.53,187.33 674.67,187.33 702.8,187.33 730.93,187.33 759.07,187.33 787.2,187.33 815.33,187.33 843.47,187.33 871.6,187.33 899.73,187.33 927.87,187.33 956.0,187.33" fill="none" stroke="#165ec1" stroke-width="2.8" stroke-linejoin="round" />
+<line x1="811" y1="95" x2="838" y2="95" stroke="#087966" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="847" y="101" font-size="16" fill="#087966" text-anchor="start" font-weight="400">Задание</text>
+<polyline points="112.0,187.33 140.13,187.33 168.27,187.33 196.4,187.33 224.53,187.33 252.67,187.33 280.8,187.33 308.93,187.33 337.07,187.33 365.2,187.33 393.33,187.33 421.47,187.33 449.6,187.33 477.73,187.33 505.87,187.33 534.0,187.33 562.13,187.33 590.27,187.33 618.4,187.33 646.53,187.33 674.67,187.33 702.8,187.33 730.93,187.33 759.07,187.33 787.2,187.33 815.33,187.33 843.47,187.33 871.6,187.33 899.73,187.33 927.87,187.33 956.0,187.33" fill="none" stroke="#087966" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<text x="40" y="395" font-size="18" fill="#152e48" text-anchor="start" font-weight="700">Управляющий сигнал</text>
+<line x1="112" y1="580.0" x2="956" y2="580.0" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="585.0" font-size="15" fill="#506477" text-anchor="end" font-weight="400">9</text>
+<line x1="112" y1="524.6666666666666" x2="956" y2="524.6666666666666" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="529.6666666666666" font-size="15" fill="#506477" text-anchor="end" font-weight="400">10</text>
+<line x1="112" y1="469.3333333333333" x2="956" y2="469.3333333333333" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="474.3333333333333" font-size="15" fill="#506477" text-anchor="end" font-weight="400">11</text>
+<line x1="112" y1="414.0" x2="956" y2="414.0" stroke="#dce4ec" stroke-width="1" />
+<text x="100" y="419.0" font-size="15" fill="#506477" text-anchor="end" font-weight="400">12</text>
+<line x1="112.0" y1="414" x2="112.0" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="112.0" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">0</text>
+<line x1="252.67" y1="414" x2="252.67" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="252.67" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">5</text>
+<line x1="393.33" y1="414" x2="393.33" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="393.33" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">10</text>
+<line x1="534.0" y1="414" x2="534.0" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="534.0" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">15</text>
+<line x1="674.67" y1="414" x2="674.67" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="674.67" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">20</text>
+<line x1="815.33" y1="414" x2="815.33" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="815.33" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">25</text>
+<line x1="956.0" y1="414" x2="956.0" y2="580" stroke="#e2eaf1" stroke-width="1" />
+<text x="956.0" y="602" font-size="15" fill="#506477" text-anchor="middle" font-weight="400">30</text>
+<line x1="811" y1="389" x2="838" y2="389" stroke="#b44621" stroke-width="3" />
+<text x="847" y="395" font-size="16" fill="#b44621" text-anchor="start" font-weight="400">Сигнал u</text>
+<polyline points="112.0,414.0 140.13,414.0 140.13,511.39 168.27,511.39 168.27,453.57 196.4,453.57 196.4,510.98 224.53,510.98 224.53,511.24 252.67,511.24 252.67,524.86 280.8,524.86 280.8,523.91 308.93,523.91 308.93,525.63 337.07,525.63 337.07,524.81 365.2,524.81 365.2,524.91 393.33,524.91 393.33,524.68 421.47,524.68 421.47,524.69 449.6,524.69 449.6,524.65 477.73,524.65 477.73,524.67 505.87,524.67 505.87,524.66 534.0,524.66 534.0,524.67 562.13,524.67 562.13,524.67 590.27,524.67 590.27,524.67 618.4,524.67 618.4,524.67 646.53,524.67 646.53,524.67 674.67,524.67 674.67,524.67 702.8,524.67 702.8,524.67 730.93,524.67 730.93,524.67 759.07,524.67 759.07,524.67 787.2,524.67 787.2,524.67 815.33,524.67 815.33,524.67 843.47,524.67 843.47,524.67 871.6,524.67 871.6,524.67 899.73,524.67 899.73,524.67 927.87,524.67 927.87,524.67 956.0,524.67" fill="none" stroke="#b44621" stroke-width="2.8" stroke-linejoin="round" />
+<text x="535" y="635" font-size="17" fill="#152e48" text-anchor="middle" font-weight="400">Номер шага k</text>
+</g></svg>
