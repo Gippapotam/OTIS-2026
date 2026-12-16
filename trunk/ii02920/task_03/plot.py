@@ -9,6 +9,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+RESULT_CSV = "result.csv"
 TARGET = "Задание"
 LEFT, RIGHT = 112, 956
 BLUE, RED, GREEN, INK = "#165ec1", "#b44621", "#087966", "#152e48"
@@ -132,14 +133,14 @@ def report():
         def run(inputs):
             subprocess.run([str(exe)], input=inputs, cwd=tmp, check=True,
                            text=True, stdout=subprocess.DEVNULL)
-            return read_csv(Path(tmp) / "result.csv")
+            return read_csv(Path(tmp) / RESULT_CSV)
 
         for i, (model, goal, steps, label) in enumerate(
                 [(1, 10, 30, "1.10"), (1, 30, 30, "1.10"),
                  (2, 0.5, 30, "2.5"), (3, 10, 80, "3.10")], 1):
             data = run(f"{model}\n{goal}\n1\n{steps}\n1\n")
             if i == 1:
-                (ROOT / "doc/result.csv").write_bytes((Path(tmp) / "result.csv").read_bytes())
+                (ROOT / "doc" / RESULT_CSV).write_bytes((Path(tmp) / RESULT_CSV).read_bytes())
             svg = chart(f"Модель {label}  ·  ПИД-регулирование", data)
             (folder / f"graph{i}.svg").write_text(svg, encoding="utf-8")
             print(f"Модель {label}   w = {goal}   y({steps}) = {data['y'][-1]:.8f}")
@@ -154,7 +155,7 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["--report"]:
         report()
     elif len(sys.argv) == 1:
-        result = chart("Переходный процесс", read_csv(ROOT / "result.csv"))
+        result = chart("Переходный процесс", read_csv(ROOT / RESULT_CSV))
         (ROOT / "graph.svg").write_text(result, encoding="utf-8")
     else:
         raise SystemExit("Использование: python3 plot.py [--report]")

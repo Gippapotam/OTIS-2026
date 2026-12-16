@@ -63,6 +63,47 @@ static void saveResults(const std::vector<Sample>& rows) {
     if (!file) throw std::ios_base::failure("Ошибка записи result.csv");
 }
 
+/// Возвращает обозначение модели по номеру из меню.
+static const char* modelName(int type) {
+    if (type == 1) return "1.10";
+    if (type == 2) return "2.5";
+    return "3.10";
+}
+
+/// Выводит выбранный режим, измерения и причину завершения расчёта.
+static void printResults(int type, const Experiment& exp, const std::vector<Sample>& rows) {
+    std::cout << "\n";
+    std::cout << (exp.mode == Mode::Fixed ? "Режим А" : "Режим Б")
+              << "   |   Модель " << modelName(type)
+              << std::fixed << std::setprecision(6);
+    if (exp.mode == Mode::Fixed) std::cout << "   |   Число шагов " << exp.steps;
+    else std::cout << "   |   Допуск " << std::defaultfloat << exp.epsilon << " °C";
+    std::cout << '\n';
+    printTable(std::cout, rows);
+    const Sample& last = rows.back();
+    if (exp.mode == Mode::UntilTolerance) {
+        if (std::abs(last.e) < exp.epsilon) std::cout << "Заданная точность достигнута.\n";
+        else std::cout << "Достигнут лимит шагов. Заданная точность не достигнута.\n";
+    }
+    std::cout << "Выполнено шагов — " << last.k << ". Итоговая температура "
+              << std::fixed << std::setprecision(6) << last.y << " °C.\n"
+              << "Абсолютная ошибка " << std::abs(last.e) << " °C.\n"
+              << "Таблица сохранена в result.csv\n";
+}
+
+/// Считывает настройки регулятора и проверяет границы сигнала.
+static void readControllerSettings(PIDSettings& p) {
+    p.dt = ask("Шаг времени dt", p.dt, 1e-9, 1e6);
+    p.kp = ask("Kp", p.kp, -1e6, 1e6);
+    p.ki = ask("Ki", p.ki, -1e6, 1e6);
+    p.kd = ask("Kd", p.kd, -1e6, 1e6);
+    p.uMin = ask("Нижний предел u", p.uMin, -1e6, 0.0);
+    do {
+        p.uMax = ask("Верхний предел u", p.uMax, 0.0, 1e6);
+        if (p.uMax <= p.uMin) std::cout << "Верхний предел должен быть больше нижнего.\n";
+    } while (p.uMax <= p.uMin);
+}
+
 /// Запрашивает модель, режим остановки и при необходимости коэффициенты.
 int main() {
     try {
@@ -94,15 +135,7 @@ int main() {
             b = ask(type == 1 ? "b1" : "b", b, -1e6, 1e6);
             if (type == 1) b2 = ask("b2", b2, -1e6, 1e6);
             y0 = ask("Начальная температура", y0, -1e6, 1e6);
-            p.dt = ask("Шаг времени dt", p.dt, 1e-9, 1e6);
-            p.kp = ask("Kp", p.kp, -1e6, 1e6);
-            p.ki = ask("Ki", p.ki, -1e6, 1e6);
-            p.kd = ask("Kd", p.kd, -1e6, 1e6);
-            p.uMin = ask("Нижний предел u", p.uMin, -1e6, 0.0);
-            do {
-                p.uMax = ask("Верхний предел u", p.uMax, 0.0, 1e6);
-                if (p.uMax <= p.uMin) std::cout << "Верхний предел должен быть больше нижнего.\n";
-            } while (p.uMax <= p.uMin);
+            readControllerSettings(p);
         }
 
         std::unique_ptr<Model> model;
@@ -115,23 +148,7 @@ int main() {
         }
         auto rows = simulate(*model, p, exp);
         saveResults(rows);
-        std::cout << "\n";
-        std::cout << (exp.mode == Mode::Fixed ? "Режим А" : "Режим Б")
-                  << "   |   Модель " << (type == 1 ? "1.10" : (type == 2 ? "2.5" : "3.10"))
-                  << std::fixed << std::setprecision(6);
-        if (exp.mode == Mode::Fixed) std::cout << "   |   Число шагов " << exp.steps;
-        else std::cout << "   |   Допуск " << std::defaultfloat << exp.epsilon << " °C";
-        std::cout << '\n';
-        printTable(std::cout, rows);
-        const Sample& last = rows.back();
-        if (exp.mode == Mode::UntilTolerance) {
-            if (std::abs(last.e) < exp.epsilon) std::cout << "Заданная точность достигнута.\n";
-            else std::cout << "Достигнут лимит шагов. Заданная точность не достигнута.\n";
-        }
-        std::cout << "Выполнено шагов — " << last.k << ". Итоговая температура "
-                  << std::fixed << std::setprecision(6) << last.y << " °C.\n"
-                  << "Абсолютная ошибка " << std::abs(last.e) << " °C.\n"
-                  << "Таблица сохранена в result.csv\n";
+        printResults(type, exp, rows);
         return 0;
     } catch (const std::exception& error) {
         std::cerr << "Ошибка. " << error.what() << '\n';
