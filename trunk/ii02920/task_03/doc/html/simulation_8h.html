@@ -108,8 +108,8 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 
 <p>Параметры эксперимента и формат результатов.  
 <a href="#details">Подробнее...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="_model_8h_source.html">Model.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="_p_i_d_controller_8h_source.html">PIDController.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="Model_8h_source.html">Model.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="PIDController_8h_source.html">PIDController.h</a>&quot;</code><br />
 <code>#include &lt;iosfwd&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -118,10 +118,10 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Классы</h2></td></tr>
-<tr class="memitem:Experiment" id="r_Experiment"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_experiment.html">Experiment</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность.  <a href="struct_experiment.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:Sample" id="r_Sample"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sample.html">Sample</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Одна строка таблицы. Последняя строка не содержит нового управления.  <a href="struct_sample.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:Experiment" id="r_Experiment"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structExperiment.html">Experiment</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">В режиме А steps задаёт число переходов, в режиме Б ограничивает длительность.  <a href="structExperiment.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:Sample" id="r_Sample"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structSample.html">Sample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Одна строка таблицы. Последняя строка не содержит нового управления.  <a href="structSample.html#details">Подробнее...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Перечисления</h2></td></tr>
@@ -132,11 +132,11 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Функции</h2></td></tr>
-<tr class="memitem:a4111896aa2c9e8036ebbac1806ff835a" id="r_a4111896aa2c9e8036ebbac1806ff835a"><td class="memItemLeft">std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4111896aa2c9e8036ebbac1806ff835a">simulate</a> (<a class="el" href="class_model.html">Model</a> &amp;model, const <a class="el" href="struct_p_i_d_settings.html">PIDSettings</a> &amp;settings, <a class="el" href="struct_experiment.html">Experiment</a> experiment)</td></tr>
+<tr class="memitem:a4111896aa2c9e8036ebbac1806ff835a" id="r_a4111896aa2c9e8036ebbac1806ff835a"><td class="memItemLeft">std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4111896aa2c9e8036ebbac1806ff835a">simulate</a> (<a class="el" href="classModel.html">Model</a> &amp;model, const <a class="el" href="structPIDSettings.html">PIDSettings</a> &amp;settings, <a class="el" href="structExperiment.html">Experiment</a> experiment)</td></tr>
 <tr class="memdesc:a4111896aa2c9e8036ebbac1806ff835a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Моделирует замкнутый контур с начального состояния объекта.  <br /></td></tr>
-<tr class="memitem:a5198ddec66cf0a455f9800b392b86c90" id="r_a5198ddec66cf0a455f9800b392b86c90"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5198ddec66cf0a455f9800b392b86c90">writeCSV</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;data)</td></tr>
+<tr class="memitem:a5198ddec66cf0a455f9800b392b86c90" id="r_a5198ddec66cf0a455f9800b392b86c90"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5198ddec66cf0a455f9800b392b86c90">writeCSV</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt; &amp;data)</td></tr>
 <tr class="memdesc:a5198ddec66cf0a455f9800b392b86c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет все отсчёты без округления до экранной точности.  <br /></td></tr>
-<tr class="memitem:a5d88e1496760400ee064bef9764ad514" id="r_a5d88e1496760400ee064bef9764ad514"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d88e1496760400ee064bef9764ad514">printTable</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;data)</td></tr>
+<tr class="memitem:a5d88e1496760400ee064bef9764ad514" id="r_a5d88e1496760400ee064bef9764ad514"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d88e1496760400ee064bef9764ad514">printTable</a> (std::ostream &amp;out, const std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt; &amp;data)</td></tr>
 <tr class="memdesc:a5d88e1496760400ee064bef9764ad514"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выводит выровненную таблицу, сокращая длинные расчёты только на экране.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
@@ -185,14 +185,14 @@ document.addEventListener('DOMContentLoaded', codefold.init);
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Выводит выровненную таблицу, сокращая длинные расчёты только на экране. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00047">47</a></p>
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00048">48</a></p>
 
 </div>
 </div>
@@ -203,26 +203,26 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; simulate </td>
+          <td class="memname">std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt; simulate </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_model.html">Model</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>model</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classModel.html">Model</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>model</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="struct_p_i_d_settings.html">PIDSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="structPIDSettings.html">PIDSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_experiment.html">Experiment</a></td>          <td class="paramname"><span class="paramname"><em>experiment</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="structExperiment.html">Experiment</a></td>          <td class="paramname"><span class="paramname"><em>experiment</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Моделирует замкнутый контур с начального состояния объекта. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00009">9</a></p>
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00010">10</a></p>
 
 </div>
 </div>
@@ -240,14 +240,14 @@ document.addEventListener('DOMContentLoaded', codefold.init);
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_sample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structSample.html">Sample</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Сохраняет все отсчёты без округления до экранной точности. </p>
 
-<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00038">38</a></p>
+<p class="definition">См. определение в файле <a class="el" href="simulation_8cpp_source.html">simulation.cpp</a> строка <a class="el" href="simulation_8cpp_source.html#l00039">39</a></p>
 
 </div>
 </div>

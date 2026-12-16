@@ -11,6 +11,7 @@
 #include <algorithm>
 #include <fstream>
 #include <iostream>
+#include <iomanip>
 #include <memory>
 #include <sstream>
 #include <string>
@@ -115,14 +116,21 @@ int main() {
         auto rows = simulate(*model, p, exp);
         saveResults(rows);
         std::cout << "\n";
+        std::cout << (exp.mode == Mode::Fixed ? "Режим А" : "Режим Б")
+                  << "   |   Модель " << (type == 1 ? "1.10" : (type == 2 ? "2.5" : "3.10"))
+                  << std::fixed << std::setprecision(6);
+        if (exp.mode == Mode::Fixed) std::cout << "   |   Число шагов " << exp.steps;
+        else std::cout << "   |   Допуск " << std::defaultfloat << exp.epsilon << " °C";
+        std::cout << '\n';
         printTable(std::cout, rows);
         const Sample& last = rows.back();
         if (exp.mode == Mode::UntilTolerance) {
-            if (std::abs(last.e) < exp.epsilon) std::cout << "Заданная точность достигнута. ";
-            else std::cout << "Достигнут лимит шагов. Заданная точность не достигнута. ";
+            if (std::abs(last.e) < exp.epsilon) std::cout << "Заданная точность достигнута.\n";
+            else std::cout << "Достигнут лимит шагов. Заданная точность не достигнута.\n";
         }
         std::cout << "Выполнено шагов — " << last.k << ". Итоговая температура "
-                  << last.y << " °C, |e| = " << std::abs(last.e) << " °C.\n"
+                  << std::fixed << std::setprecision(6) << last.y << " °C.\n"
+                  << "Абсолютная ошибка " << std::abs(last.e) << " °C.\n"
                   << "Таблица сохранена в result.csv\n";
         return 0;
     } catch (const std::exception& error) {

@@ -4,9 +4,9 @@ cd "$(dirname "$0")"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH:/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin"
 echo "[1/4] Сборка программы и Google Test"
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
-cmake --build build --parallel
+cmake --build build --parallel --clean-first
 echo "[2/4] Модульные тесты"
-(cd build && ctest --output-on-failure --no-tests=error) | tee test_report.txt
+(cd build && ctest --output-on-failure --no-tests=error) | tee test_report.txt doc/test_report.txt
 
 echo "[3/4] Документация Doxygen"
 if command -v doxygen >/dev/null; then

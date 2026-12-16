@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['sample_0',['Sample',['../struct_sample.html',1,'']]]
+  ['sample_0',['Sample',['../structSample.html',1,'']]]
 ];

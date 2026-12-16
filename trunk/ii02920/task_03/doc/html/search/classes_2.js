@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['pidcontroller_0',['PIDController',['../class_p_i_d_controller.html',1,'']]],
-  ['pidsettings_1',['PIDSettings',['../struct_p_i_d_settings.html',1,'']]]
+  ['pidcontroller_0',['PIDController',['../classPIDController.html',1,'']]],
+  ['pidsettings_1',['PIDSettings',['../structPIDSettings.html',1,'']]]
 ];

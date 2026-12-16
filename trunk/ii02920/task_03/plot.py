@@ -138,6 +138,8 @@ def report():
                 [(1, 10, 30, "1.10"), (1, 30, 30, "1.10"),
                  (2, 0.5, 30, "2.5"), (3, 10, 80, "3.10")], 1):
             data = run(f"{model}\n{goal}\n1\n{steps}\n1\n")
+            if i == 1:
+                (ROOT / "doc/result.csv").write_bytes((Path(tmp) / "result.csv").read_bytes())
             svg = chart(f"Модель {label}  ·  ПИД-регулирование", data)
             (folder / f"graph{i}.svg").write_text(svg, encoding="utf-8")
             print(f"Модель {label}   w = {goal}   y({steps}) = {data['y'][-1]:.8f}")

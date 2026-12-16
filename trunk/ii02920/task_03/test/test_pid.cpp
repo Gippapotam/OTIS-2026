@@ -163,3 +163,24 @@ TEST(Output, CSVHasNoExtraControlAtEndpoint) {
     writeCSV(csv, simulate(plant, {1, 0, 0, 1}, {2, Mode::Fixed, 1}));
     EXPECT_EQ(csv.str(), "k,t,w,y,e,u\n0,0,2,0,2,2\n1,1,2,2,0,\n");
 }
+
+TEST(Output, ConsoleHeaderAndSixDecimals) {
+    std::ostringstream out;
+    printTable(out, {{0, 0, 10, 0, 10, 12}, {1, 1, 10, 10.027450368, -0.027450368, std::nullopt}});
+    std::string line;
+    std::istringstream table(out.str());
+    std::getline(table, line);
+    EXPECT_EQ(line, std::string(77, '='));
+    std::getline(table, line);
+    EXPECT_NE(line.find("ШАГ k"), std::string::npos);
+    EXPECT_NE(line.find("СИГНАЛ u(k)"), std::string::npos);
+    std::getline(table, line);
+    EXPECT_EQ(line, std::string(77, '='));
+    std::string value;
+    for (const auto* expected : {"0.000000", "0.000000", "10.000000", "0.000000",
+                                 "10.000000", "12.000000", "1.000000", "1.000000",
+                                 "10.000000", "10.027450", "-0.027450", "-"}) {
+        ASSERT_TRUE(table >> value);
+        EXPECT_EQ(value, expected);
+    }
+}

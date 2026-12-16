@@ -5,6 +5,7 @@
 #include <iomanip>
 #include <limits>
 #include <ostream>
+#include <string>
 
 std::vector<Sample> simulate(Model& model, const PIDSettings& settings, Experiment experiment) {
     if (experiment.steps < 1 || experiment.steps > 100000 || !std::isfinite(experiment.target))
@@ -45,18 +46,32 @@ void writeCSV(std::ostream& out, const std::vector<Sample>& data) {
 }
 
 void printTable(std::ostream& out, const std::vector<Sample>& data) {
-    out << std::setw(7) << "k";
-    for (auto name : {"t", "w", "y(k)", "e(k)", "u(k)"}) out << std::setw(15) << name;
-    out << '\n' << std::setprecision(7);
+    const auto flags = out.flags();
+    const auto precision = out.precision();
+    const std::string border(77, '=');
+    out << border << '\n'
+        << "       ШАГ k      ВРЕМЯ t    ЗАДАНИЕ w   ТЕМП. y(k)  ОШИБКА e(k)  СИГНАЛ u(k)\n"
+        << border << '\n' << std::right << std::fixed << std::setprecision(6);
+
+    const auto field = [&out](double value) {
+        // Не показываем минус у значений, округляющихся до нуля.
+        out << ' ' << std::setw(12) << (std::abs(value) < 0.0000005 ? 0.0 : value);
+    };
     for (const Sample& row : data) {
         if (data.size() > 51 && row.k >= 15 && row.k < data.back().k - 4) {
             if (row.k == 15) out << "    ...   Все строки сохранены в result.csv\n";
             continue;
         }
-        out << std::setw(7) << row.k << std::setw(15) << row.t << std::setw(15) << row.w
-            << std::setw(15) << row.y << std::setw(15) << row.e << std::setw(15);
-        if (row.u.has_value()) out << *row.u;
-        else out << "-";
+        out << std::setw(12) << static_cast<double>(row.k);
+        field(row.t);
+        field(row.w);
+        field(row.y);
+        field(row.e);
+        if (row.u.has_value()) field(*row.u);
+        else out << std::setw(13) << "-";
         out << '\n';
     }
+    out << border << '\n';
+    out.flags(flags);
+    out.precision(precision);
 }

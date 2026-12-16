@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH:/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin"
 base="$PWD"
 cmake -S . -B build -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release
-cmake --build build --target ii02920_task03 --parallel
+cmake --build build --target ii02920_task03 --clean-first --parallel
 
 # После отмены расчёта старый CSV не должен выдаваться за результат нового опыта.
 temp="$(mktemp -d "$base/build/run.XXXXXX")"
