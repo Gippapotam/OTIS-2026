@@ -1,0 +1,351 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PID Control System: Класс PIDController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">PID Control System
+   </div>
+   <div id="projectbrief">Симуляция системы ПИД-управления</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_p_i_d_controller.html','','class_p_i_d_controller-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс PIDController</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс цифрового ПИД-регулятора.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="pid_8h_source.html">pid.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ab9b89da1b67efa6c7fc519bb92e22695" id="r_ab9b89da1b67efa6c7fc519bb92e22695"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab9b89da1b67efa6c7fc519bb92e22695">PIDController</a> (double kp, double ki, double kd, double min, double max)</td></tr>
+<tr class="memdesc:ab9b89da1b67efa6c7fc519bb92e22695"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор ПИД-регулятора.  <br /></td></tr>
+<tr class="memitem:a69c4e03b948cf48f70e0dc2fd2e0dc15" id="r_a69c4e03b948cf48f70e0dc2fd2e0dc15"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#a69c4e03b948cf48f70e0dc2fd2e0dc15">calculate</a> (double error, double dt)</td></tr>
+<tr class="memdesc:a69c4e03b948cf48f70e0dc2fd2e0dc15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет новое управляющее воздействие на основе текущей ошибки.  <br /></td></tr>
+<tr class="memitem:ab6adfbffa30414f0a83b95ba999a2fea" id="r_ab6adfbffa30414f0a83b95ba999a2fea"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ab6adfbffa30414f0a83b95ba999a2fea">reset</a> ()</td></tr>
+<tr class="memdesc:ab6adfbffa30414f0a83b95ba999a2fea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает внутреннее состояние регулятора перед новым запуском.  <br /></td></tr>
+<tr class="memitem:a160fc0ad97ba667b672aa301f5b7b2b3" id="r_a160fc0ad97ba667b672aa301f5b7b2b3"><td class="memItemLeft"><a id="a160fc0ad97ba667b672aa301f5b7b2b3" name="a160fc0ad97ba667b672aa301f5b7b2b3"></a>
+virtual&#160;</td><td class="memItemRight"><b>~PIDController</b> ()=default</td></tr>
+<tr class="memdesc:a160fc0ad97ba667b672aa301f5b7b2b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виртуальный деструктор по умолчанию. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a04221df772b587731f0ad8e5525181ea" id="r_a04221df772b587731f0ad8e5525181ea"><td class="memItemLeft"><a id="a04221df772b587731f0ad8e5525181ea" name="a04221df772b587731f0ad8e5525181ea"></a>
+double&#160;</td><td class="memItemRight"><b>Kp</b></td></tr>
+<tr class="memdesc:a04221df772b587731f0ad8e5525181ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пропорциональный коэффициент. <br /></td></tr>
+<tr class="memitem:a3b77d4d55fb7a40947b22be010e9754f" id="r_a3b77d4d55fb7a40947b22be010e9754f"><td class="memItemLeft"><a id="a3b77d4d55fb7a40947b22be010e9754f" name="a3b77d4d55fb7a40947b22be010e9754f"></a>
+double&#160;</td><td class="memItemRight"><b>Ki</b></td></tr>
+<tr class="memdesc:a3b77d4d55fb7a40947b22be010e9754f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Интегральный коэффициент. <br /></td></tr>
+<tr class="memitem:a7cebd6dfe5a9d955523e89907f1b4854" id="r_a7cebd6dfe5a9d955523e89907f1b4854"><td class="memItemLeft"><a id="a7cebd6dfe5a9d955523e89907f1b4854" name="a7cebd6dfe5a9d955523e89907f1b4854"></a>
+double&#160;</td><td class="memItemRight"><b>Kd</b></td></tr>
+<tr class="memdesc:a7cebd6dfe5a9d955523e89907f1b4854"><td class="mdescLeft">&#160;</td><td class="mdescRight">Дифференциальный коэффициент. <br /></td></tr>
+<tr class="memitem:ac65dfc23a03cd19da78df21df035d49b" id="r_ac65dfc23a03cd19da78df21df035d49b"><td class="memItemLeft"><a id="ac65dfc23a03cd19da78df21df035d49b" name="ac65dfc23a03cd19da78df21df035d49b"></a>
+double&#160;</td><td class="memItemRight"><b>u_min</b></td></tr>
+<tr class="memdesc:ac65dfc23a03cd19da78df21df035d49b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Нижний предел управляющего сигнала. <br /></td></tr>
+<tr class="memitem:ac95bdadfe65cd7c84d879b11e4bc4813" id="r_ac95bdadfe65cd7c84d879b11e4bc4813"><td class="memItemLeft"><a id="ac95bdadfe65cd7c84d879b11e4bc4813" name="ac95bdadfe65cd7c84d879b11e4bc4813"></a>
+double&#160;</td><td class="memItemRight"><b>u_max</b></td></tr>
+<tr class="memdesc:ac95bdadfe65cd7c84d879b11e4bc4813"><td class="mdescLeft">&#160;</td><td class="mdescRight">Верхний предел управляющего сигнала. <br /></td></tr>
+<tr class="memitem:a569023a3a73ba7a0bdc09899c535e472" id="r_a569023a3a73ba7a0bdc09899c535e472"><td class="memItemLeft"><a id="a569023a3a73ba7a0bdc09899c535e472" name="a569023a3a73ba7a0bdc09899c535e472"></a>
+double&#160;</td><td class="memItemRight"><b>prev_error</b></td></tr>
+<tr class="memdesc:a569023a3a73ba7a0bdc09899c535e472"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ошибка на предыдущем шаге <picture><source srcset="form_36_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ e(k-1) $" src="form_36.png"/></picture>. <br /></td></tr>
+<tr class="memitem:a279d5de5092a2d7c78acfc1dcce95ffc" id="r_a279d5de5092a2d7c78acfc1dcce95ffc"><td class="memItemLeft"><a id="a279d5de5092a2d7c78acfc1dcce95ffc" name="a279d5de5092a2d7c78acfc1dcce95ffc"></a>
+double&#160;</td><td class="memItemRight"><b>prev_error2</b></td></tr>
+<tr class="memdesc:a279d5de5092a2d7c78acfc1dcce95ffc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ошибка на позапрошлом шаге <picture><source srcset="form_37_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ e(k-2) $" src="form_37.png"/></picture>. <br /></td></tr>
+<tr class="memitem:a9058ab36470d3f1d35f08d00b60cd9e3" id="r_a9058ab36470d3f1d35f08d00b60cd9e3"><td class="memItemLeft"><a id="a9058ab36470d3f1d35f08d00b60cd9e3" name="a9058ab36470d3f1d35f08d00b60cd9e3"></a>
+double&#160;</td><td class="memItemRight"><b>prev_u</b></td></tr>
+<tr class="memdesc:a9058ab36470d3f1d35f08d00b60cd9e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Управляющее воздействие на предыдущем шаге <picture><source srcset="form_38_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ u(k-1) $" src="form_38.png"/></picture>. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс цифрового ПИД-регулятора. </p>
+<p>Реализует инкрементальный алгоритм (алгоритм скорости), который вычисляет не само управляющее воздействие, а его приращение: </p><p class="formulaDsp">
+<picture><source srcset="form_32_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaDsp" alt="\&zwj;[ \Delta u(k) = K_p \Delta e(k) + K_i e(k) dt + \frac{K_d}{dt} \Delta^2 e(k) \&zwj;]" src="form_32.png"/></picture>
+</p>
+<p> где <picture><source srcset="form_33_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta e(k) = e(k) - e(k-1) $" src="form_33.png"/></picture>, а <picture><source srcset="form_34_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta^2 e(k) = e(k) - 2e(k-1) + e(k-2) $" src="form_34.png"/></picture>.</p>
+<p>Новое управляющее воздействие получается как <picture><source srcset="form_35_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ u(k) = u(k-1) + \Delta u(k) $" src="form_35.png"/></picture> с последующим ограничением в диапазоне [u_min, u_max].</p>
+<dl class="section note"><dt>Заметки</dt><dd>Класс содержит виртуальные методы, поэтому может быть унаследован для реализации нестандартных вариантов регулятора. </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>При dt = 0 возникает деление на ноль в дифференциальной части. </dd></dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ab9b89da1b67efa6c7fc519bb92e22695" name="ab9b89da1b67efa6c7fc519bb92e22695"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9b89da1b67efa6c7fc519bb92e22695">&#9670;&#160;</a></span>PIDController()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PIDController::PIDController </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>kp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>ki</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>kd</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор ПИД-регулятора. </p>
+<p>Инициализирует коэффициенты и пределы, после чего вызывает <a class="el" href="#ab6adfbffa30414f0a83b95ba999a2fea" title="Сбрасывает внутреннее состояние регулятора перед новым запуском.">reset()</a> для обнуления внутренней истории.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">kp</td><td>Пропорциональный коэффициент. </td></tr>
+    <tr><td class="paramname">ki</td><td>Интегральный коэффициент. </td></tr>
+    <tr><td class="paramname">kd</td><td>Дифференциальный коэффициент. </td></tr>
+    <tr><td class="paramname">min</td><td>Минимальное значение управления (нижняя граница насыщения). </td></tr>
+    <tr><td class="paramname">max</td><td>Максимальное значение управления (верхняя граница насыщения).</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Заметки</dt><dd>Если min &gt; max, поведение не определено — границы не проверяются. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="#ab6adfbffa30414f0a83b95ba999a2fea" title="Сбрасывает внутреннее состояние регулятора перед новым запуском.">reset()</a></dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">kp</td><td>Пропорциональный коэффициент. </td></tr>
+    <tr><td class="paramname">ki</td><td>Интегральный коэффициент. </td></tr>
+    <tr><td class="paramname">kd</td><td>Дифференциальный коэффициент. </td></tr>
+    <tr><td class="paramname">min</td><td>Минимальное значение управления. </td></tr>
+    <tr><td class="paramname">max</td><td>Максимальное значение управления. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="#ab6adfbffa30414f0a83b95ba999a2fea" title="Сбрасывает внутреннее состояние регулятора перед новым запуском.">PIDController::reset()</a> </dd></dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a69c4e03b948cf48f70e0dc2fd2e0dc15" name="a69c4e03b948cf48f70e0dc2fd2e0dc15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69c4e03b948cf48f70e0dc2fd2e0dc15">&#9670;&#160;</a></span>calculate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double PIDController::calculate </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>error</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dt</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисляет новое управляющее воздействие на основе текущей ошибки. </p>
+<p>Вычисляет новое управляющее воздействие (инкрементальный алгоритм).</p>
+<p>Реализует один шаг инкрементального алгоритма:</p><ol type="1">
+<li>Вычисляет приращения P-, I- и D-составляющих.</li>
+<li>Суммирует их и добавляет к предыдущему управлению.</li>
+<li>Применяет anti-windup: если выход упёрся в предел, а интегральная составляющая толкает его дальше — она вычитается из приращения.</li>
+<li>Ограничивает результат диапазоном [u_min, u_max].</li>
+<li>Сохраняет историю (ошибки и управление) для следующего шага.</li>
+</ol>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>Текущая ошибка <picture><source srcset="form_39_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ e(k) = \text{setpoint} - y $" src="form_39.png"/></picture>. </td></tr>
+    <tr><td class="paramname">dt</td><td>Шаг времени <picture><source srcset="form_24_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ dt &gt; 0 $" src="form_24.png"/></picture>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новое управляющее воздействие <picture><source srcset="form_40_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ u(k) $" src="form_40.png"/></picture>, ограниченное [u_min, u_max].</dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>При dt = 0 возможно деление на ноль в дифференциальной части. </dd></dl>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="#ab6adfbffa30414f0a83b95ba999a2fea" title="Сбрасывает внутреннее состояние регулятора перед новым запуском.">reset()</a></dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>Текущая ошибка <picture><source srcset="form_23_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ e(k) $" src="form_23.png"/></picture>. </td></tr>
+    <tr><td class="paramname">dt</td><td>Шаг времени <picture><source srcset="form_24_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ dt &gt; 0 $" src="form_24.png"/></picture>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новое управляющее воздействие, ограниченное [u_min, u_max].</dd></dl>
+<ol type="1">
+<li><picture><source srcset="form_25_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta P = K_p (e(k) - e(k-1)) $" src="form_25.png"/></picture></li>
+<li><picture><source srcset="form_26_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta I = K_i e(k) dt $" src="form_26.png"/></picture></li>
+<li><picture><source srcset="form_27_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta D = \frac{K_d}{dt}(e(k) - 2e(k-1) + e(k-2)) $" src="form_27.png"/></picture></li>
+<li><picture><source srcset="form_28_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta u = \Delta P + \Delta I + \Delta D $" src="form_28.png"/></picture></li>
+<li>Anti-windup: если новое <picture><source srcset="form_29_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ u $" src="form_29.png"/></picture> выходит за предел и <picture><source srcset="form_30_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta I $" src="form_30.png"/></picture> толкает его дальше — <picture><source srcset="form_30_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta I $" src="form_30.png"/></picture> вычитается из <picture><source srcset="form_31_dark.png" media="(prefers-color-scheme: dark)"/><img class="formulaInl" alt="$ \Delta u $" src="form_31.png"/></picture>.</li>
+<li>Ограничение результата в [u_min, u_max].</li>
+<li>Обновление истории: prev_error2 = prev_error, prev_error = error, prev_u = new_u.</li>
+</ol>
+<dl class="section warning"><dt>Предупреждения</dt><dd>При dt = 0 возможно деление на ноль в дифференциальной части. </dd></dl>
+
+</div>
+</div>
+<a id="ab6adfbffa30414f0a83b95ba999a2fea" name="ab6adfbffa30414f0a83b95ba999a2fea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6adfbffa30414f0a83b95ba999a2fea">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PIDController::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сбрасывает внутреннее состояние регулятора перед новым запуском. </p>
+<p>Сбрасывает внутреннее состояние регулятора.</p>
+<p>Обнуляет prev_error, prev_error2 и prev_u. Коэффициенты и пределы сохраняются. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>src/<a class="el" href="pid_8h_source.html">pid.h</a></li>
+<li>src/<a class="el" href="pid_8cpp.html">pid.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_p_i_d_controller.html">PIDController</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

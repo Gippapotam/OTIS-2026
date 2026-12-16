@@ -1,0 +1,165 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PID Control System: Исходный файл src/pid.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">PID Control System
+   </div>
+   <div id="projectbrief">Симуляция системы ПИД-управления</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('pid_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">pid.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="pid_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html">   26</a></span><span class="keyword">class </span><a class="code hl_function" href="class_p_i_d_controller.html#ab9b89da1b67efa6c7fc519bb92e22695">PIDController</a> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a04221df772b587731f0ad8e5525181ea">   28</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a04221df772b587731f0ad8e5525181ea">Kp</a>; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a3b77d4d55fb7a40947b22be010e9754f">   29</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a3b77d4d55fb7a40947b22be010e9754f">Ki</a>; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a7cebd6dfe5a9d955523e89907f1b4854">   30</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a7cebd6dfe5a9d955523e89907f1b4854">Kd</a>; </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#ac65dfc23a03cd19da78df21df035d49b">   32</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#ac65dfc23a03cd19da78df21df035d49b">u_min</a>; </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#ac95bdadfe65cd7c84d879b11e4bc4813">   33</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#ac95bdadfe65cd7c84d879b11e4bc4813">u_max</a>; </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a569023a3a73ba7a0bdc09899c535e472">   35</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a569023a3a73ba7a0bdc09899c535e472">prev_error</a>;  </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a279d5de5092a2d7c78acfc1dcce95ffc">   36</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a279d5de5092a2d7c78acfc1dcce95ffc">prev_error2</a>; </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a9058ab36470d3f1d35f08d00b60cd9e3">   37</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_p_i_d_controller.html#a9058ab36470d3f1d35f08d00b60cd9e3">prev_u</a>;      </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_function" href="class_p_i_d_controller.html#ab9b89da1b67efa6c7fc519bb92e22695">PIDController</a>(<span class="keywordtype">double</span> kp, <span class="keywordtype">double</span> ki, <span class="keywordtype">double</span> kd, <span class="keywordtype">double</span> min, <span class="keywordtype">double</span> max);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">virtual</span> <span class="keywordtype">double</span> <a class="code hl_function" href="class_p_i_d_controller.html#a69c4e03b948cf48f70e0dc2fd2e0dc15">calculate</a>(<span class="keywordtype">double</span> error, <span class="keywordtype">double</span> dt);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_p_i_d_controller.html#ab6adfbffa30414f0a83b95ba999a2fea">reset</a>();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="class_p_i_d_controller.html#a160fc0ad97ba667b672aa301f5b7b2b3">   86</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_p_i_d_controller.html#a160fc0ad97ba667b672aa301f5b7b2b3">~PIDController</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>};</div>
+</div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a04221df772b587731f0ad8e5525181ea"><div class="ttname"><a href="class_p_i_d_controller.html#a04221df772b587731f0ad8e5525181ea">PIDController::Kp</a></div><div class="ttdeci">double Kp</div><div class="ttdoc">Пропорциональный коэффициент.</div><div class="ttdef"><b>Определения</b> pid.h:28</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a160fc0ad97ba667b672aa301f5b7b2b3"><div class="ttname"><a href="class_p_i_d_controller.html#a160fc0ad97ba667b672aa301f5b7b2b3">PIDController::~PIDController</a></div><div class="ttdeci">virtual ~PIDController()=default</div><div class="ttdoc">Виртуальный деструктор по умолчанию.</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a279d5de5092a2d7c78acfc1dcce95ffc"><div class="ttname"><a href="class_p_i_d_controller.html#a279d5de5092a2d7c78acfc1dcce95ffc">PIDController::prev_error2</a></div><div class="ttdeci">double prev_error2</div><div class="ttdoc">Ошибка на позапрошлом шаге .</div><div class="ttdef"><b>Определения</b> pid.h:36</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a3b77d4d55fb7a40947b22be010e9754f"><div class="ttname"><a href="class_p_i_d_controller.html#a3b77d4d55fb7a40947b22be010e9754f">PIDController::Ki</a></div><div class="ttdeci">double Ki</div><div class="ttdoc">Интегральный коэффициент.</div><div class="ttdef"><b>Определения</b> pid.h:29</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a569023a3a73ba7a0bdc09899c535e472"><div class="ttname"><a href="class_p_i_d_controller.html#a569023a3a73ba7a0bdc09899c535e472">PIDController::prev_error</a></div><div class="ttdeci">double prev_error</div><div class="ttdoc">Ошибка на предыдущем шаге .</div><div class="ttdef"><b>Определения</b> pid.h:35</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a69c4e03b948cf48f70e0dc2fd2e0dc15"><div class="ttname"><a href="class_p_i_d_controller.html#a69c4e03b948cf48f70e0dc2fd2e0dc15">PIDController::calculate</a></div><div class="ttdeci">virtual double calculate(double error, double dt)</div><div class="ttdoc">Вычисляет новое управляющее воздействие на основе текущей ошибки.</div><div class="ttdef"><b>Определения</b> pid.cpp:54</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a7cebd6dfe5a9d955523e89907f1b4854"><div class="ttname"><a href="class_p_i_d_controller.html#a7cebd6dfe5a9d955523e89907f1b4854">PIDController::Kd</a></div><div class="ttdeci">double Kd</div><div class="ttdoc">Дифференциальный коэффициент.</div><div class="ttdef"><b>Определения</b> pid.h:30</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_a9058ab36470d3f1d35f08d00b60cd9e3"><div class="ttname"><a href="class_p_i_d_controller.html#a9058ab36470d3f1d35f08d00b60cd9e3">PIDController::prev_u</a></div><div class="ttdeci">double prev_u</div><div class="ttdoc">Управляющее воздействие на предыдущем шаге .</div><div class="ttdef"><b>Определения</b> pid.h:37</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_ab6adfbffa30414f0a83b95ba999a2fea"><div class="ttname"><a href="class_p_i_d_controller.html#ab6adfbffa30414f0a83b95ba999a2fea">PIDController::reset</a></div><div class="ttdeci">virtual void reset()</div><div class="ttdoc">Сбрасывает внутреннее состояние регулятора перед новым запуском.</div><div class="ttdef"><b>Определения</b> pid.cpp:29</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_ab9b89da1b67efa6c7fc519bb92e22695"><div class="ttname"><a href="class_p_i_d_controller.html#ab9b89da1b67efa6c7fc519bb92e22695">PIDController::PIDController</a></div><div class="ttdeci">PIDController(double kp, double ki, double kd, double min, double max)</div><div class="ttdoc">Конструктор ПИД-регулятора.</div><div class="ttdef"><b>Определения</b> pid.cpp:18</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_ac65dfc23a03cd19da78df21df035d49b"><div class="ttname"><a href="class_p_i_d_controller.html#ac65dfc23a03cd19da78df21df035d49b">PIDController::u_min</a></div><div class="ttdeci">double u_min</div><div class="ttdoc">Нижний предел управляющего сигнала.</div><div class="ttdef"><b>Определения</b> pid.h:32</div></div>
+<div class="ttc" id="aclass_p_i_d_controller_html_ac95bdadfe65cd7c84d879b11e4bc4813"><div class="ttname"><a href="class_p_i_d_controller.html#ac95bdadfe65cd7c84d879b11e4bc4813">PIDController::u_max</a></div><div class="ttdeci">double u_max</div><div class="ttdoc">Верхний предел управляющего сигнала.</div><div class="ttdef"><b>Определения</b> pid.h:33</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>src</b></li><li class="navelem"><a href="pid_8h.html">pid.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
